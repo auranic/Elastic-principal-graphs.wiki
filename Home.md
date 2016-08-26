@@ -2,7 +2,7 @@ Welcome to the Elastic Principal Graphs wiki!
 
 ##Introduction
 
-Principal graphs are data approximators suitable for complex branching data distributions. 
+Principal graphs are data approximators suitable for complex branching data distributions.
 
 
 ##Examples of elastic principal graph construction
