@@ -1,6 +1,6 @@
 ###Introduction
 
-Robust elastic principal graphs can resist certain amount of background noise added to the data distribution. In order to achive this, we suggested several approaches
+Robust elastic principal graphs can resist certain amount of background noise added to the data distribution. In order to achive this, we suggested two approaches:
 
 1) [Trimming the data approximation energy term by a certain robustness radius](https://arxiv.org/pdf/1603.06828.pdf)
 
