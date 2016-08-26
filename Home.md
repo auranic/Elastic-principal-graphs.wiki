@@ -11,7 +11,7 @@ Principal graphs are data approximators suitable for complex branching data dist
 
 ###Iris example, visualizing several classes of data
 
-###Human Genome Diversity Project, visualizing SNP profiles of human genomes
+###[Human Genome Diversity Project, visualizing SNP profiles of human genomes](https://github.com/auranic/Elastic-principal-graphs/wiki/Human-Genome-Diversity-Project,-visualizing-SNP-profiles-of-human-genomes)
 
 ##Bibliography on elastic principal graphs
 
