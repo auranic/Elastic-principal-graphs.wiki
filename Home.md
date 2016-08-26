@@ -6,10 +6,10 @@ Welcome to the Elastic Principal Graphs wiki!
 
 ##Examples of elastic principal graph use
 
-    ###Two-dimensional tree-like data distribution, with and without noise
+###Two-dimensional tree-like data distribution, with and without noise
 
-    ###Iris example, visualizing several classes of data
+###Iris example, visualizing several classes of data
 
-    ###Human Genome Diversity Project, visualizing SNP profiles of human genomes
+###Human Genome Diversity Project, visualizing SNP profiles of human genomes
 
 ##Bibliography on elastic principal graphs
