@@ -2,9 +2,10 @@ Welcome to the Elastic Principal Graphs wiki!
 
 ##Introduction
 
+Principal graphs are data approximators suitable for complex branching data distributions. 
 
 
-##Examples of elastic principal graph use
+##Examples of elastic principal graph construction
 
 ###Two-dimensional tree-like data distribution, with and without noise
 
@@ -20,4 +21,6 @@ Welcome to the Elastic Principal Graphs wiki!
 
 3) [Gorban A, Sumner N, Zinovyev A. Beyond The Concept of Manifolds: Principal Trees, Metro Maps, and Elastic Cubic Complexes. 2008. Lecture Notes in Computational Science and Engeneering 58: 223-240.](http://www.ihes.fr/~zinovyev/papers/9MainGorbanKeglWunschZin.pdf)
 
-4) [Gorban A., Zinovyev A. Elastic Principal Graphs and Manifolds and their Practical Applications. 2005. Computing 75,359 -379](http://www.ihes.fr/~zinovyev/papers/elmapComputing.pdf)
+4) [Gorban A., Sumner N., Zinovyev A. Topological grammars for data approximation. 2007. Applied Mathematics Letters 20(4), 382-386.](http://arxiv.org/pdf/cs/0603090v2.pdf)
+
+5) [Gorban A., Zinovyev A. Elastic Principal Graphs and Manifolds and their Practical Applications. 2005. Computing 75,359 -379](http://www.ihes.fr/~zinovyev/papers/elmapComputing.pdf)
