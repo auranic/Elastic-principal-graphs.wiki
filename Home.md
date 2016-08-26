@@ -7,7 +7,7 @@ Principal graphs are data approximators suitable for complex branching data dist
 
 ##Examples of elastic principal graph construction
 
-[Two dimensional tree like data distribution, with and without noise](https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise)
+###[Two dimensional tree like data distribution, with and without noise](https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise)
 
 ###Iris example, visualizing several classes of data
 
