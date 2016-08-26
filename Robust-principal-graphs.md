@@ -1,3 +1,11 @@
+###Introduction
+
+Robust elastic principal graphs can resist certain amount of background noise added to the data distribution. In order to achive this, we suggested several approaches
+
+1) [Trimming the data approximation energy term by a certain robustness radius](https://arxiv.org/pdf/1603.06828.pdf)
+
+2) [Exploiting the properties of piece-wise quadratic potentials (PQSQ)](https://arxiv.org/pdf/1605.06276.pdf)
+
 ###Information on the parameter values used in [Robust principal graphs paper](https://arxiv.org/pdf/1603.06828.pdf) to construct 2D examples comparing several methods
 
 **Growing Neural Gas (GNG)**: ripening period is 300, edge lifetime is 88, step of winner learning is 0.05, step of neighbours learning is 0.0006, error decreasing after bisection %is 0.5,error forgetting ratio is 0.0005, maximal number of neurons is 100.
