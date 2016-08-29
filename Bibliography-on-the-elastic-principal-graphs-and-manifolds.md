@@ -4,26 +4,28 @@
 
 <li><a href="http://arxiv.org/pdf/1406.5550.pdf">Gorban A.N. and Zinovyev A. Fast and user-friendly non-linear principal manifold learning by method of elastic maps. Proceedings of IEEE DSAA-2015 conference, 06-09/10/2015, Paris, France.</a>
 
-<li>[Zinovyev A. and Mirkes E. Data complexity measured by principal graphs. 2013. Computers and Mathematics with Applications 65:1471-1482.](http://www.ihes.fr/~zinovyev/papers/ZinovyevMirkes_CAMWA_2013.pdf)
+<li><a href="http://www.ihes.fr/~zinovyev/papers/ZinovyevMirkes_CAMWA_2013.pdf">Zinovyev A. and Mirkes E. Data complexity measured by principal graphs. 2013. Computers and Mathematics with Applications 65:1471-1482.</a>
 
-<li>[Gorban A.N., Zinovyev A. 2010. Principal manifolds and graphs in practice: from molecular biology to dynamical systems. Int J Neural Syst 20(3):219-32.](http://arxiv.org/pdf/1001.1122.pdf)
+<li><a href="http://arxiv.org/pdf/1001.1122.pdf">Gorban A.N., Zinovyev A. 2010. Principal manifolds and graphs in practice: from molecular biology to dynamical systems. Int J Neural Syst 20(3):219-32.</a>
 
-<li>[Gorban AN and Zinovyev AY. Principal Graphs and Manifolds. In Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods and Techniques (eds. Olivas E.S., Guererro J.D.M., Sober M.M., Benedito J.R.M., Lopes A.J.S.). Information Science Reference, September 4, 2009.](https://arxiv.org/ftp/arxiv/papers/0809/0809.0490.pdf)
+<li><a href="https://arxiv.org/ftp/arxiv/papers/0809/0809.0490.pdf">Gorban AN and Zinovyev AY. Principal Graphs and Manifolds. In Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods and Techniques (eds. Olivas E.S., Guererro J.D.M., Sober M.M., Benedito J.R.M., Lopes A.J.S.). Information Science Reference, September 4, 2009.</a>
 
-<li>[Gorban A and Zinovyev A. Elastic Maps and Nets for Approximating Principal Manifolds and Their Application to Microarray Data Visualization. 2008. Lecture Notes in Computational Science and Engeneering 58: 97-128](http://www.ihes.fr/~zinovyev/papers/4MainGorbanKeglWunschZin.pdf)
+<li><a href="http://www.ihes.fr/~zinovyev/papers/4MainGorbanKeglWunschZin.pdf">Gorban A and Zinovyev A. Elastic Maps and Nets for Approximating Principal Manifolds and Their Application to Microarray Data Visualization. 2008. Lecture Notes in Computational Science and Engeneering 58: 97-128 </a>
 
-<li>[Gorban A, Sumner N, Zinovyev A. Beyond The Concept of Manifolds: Principal Trees, Metro Maps, and Elastic Cubic Complexes. 2008. Lecture Notes in Computational Science and Engeneering 58: 223-240.](http://www.ihes.fr/~zinovyev/papers/9MainGorbanKeglWunschZin.pdf)
+<li><a href="http://www.ihes.fr/~zinovyev/papers/9MainGorbanKeglWunschZin.pdf">Gorban A, Sumner N, Zinovyev A. Beyond The Concept of Manifolds: Principal Trees, Metro Maps, and Elastic Cubic Complexes. 2008. Lecture Notes in Computational Science and Engeneering 58: 223-240.</a>
 
-<li>[Gorban A, Kegl B, Wunch D, Zinovyev A. (eds.) Principal Manifolds for Data Visualisation and Dimension Reduction. 2008. Lecture Notes in Computational Science and Engeneering 58, p.340.](https://www.researchgate.net/publication/271642170_Principal_Manifolds_for_Data_Visualisation_and_Dimension_Reduction_LNCSE_58?ev=srch_pub&_sg=8Jav9J3dbd4bntx_1zds2TmC2S0gC7kHhgqzTkLVuB8f7uc5B4NeM-m2E2WDq03f.mTibvnCv2o9RBvJTkpNokBjDZs397lRLs3m873YkFUEwrSTCO-k9oZ-cmIEJTHr2.wmZhMnXKgn8soxFNiHJvCIStPIGWH4LOsdweVFPwKMtk9ZgbID6sMdP0RpheXOQ5)
+<li><a href="https://www.researchgate.net/publication/271642170_Principal_Manifolds_for_Data_Visualisation_and_Dimension_Reduction_LNCSE_58?ev=srch_pub&_sg=8Jav9J3dbd4bntx_1zds2TmC2S0gC7kHhgqzTkLVuB8f7uc5B4NeM-m2E2WDq03f.mTibvnCv2o9RBvJTkpNokBjDZs397lRLs3m873YkFUEwrSTCO-k9oZ-cmIEJTHr2.wmZhMnXKgn8soxFNiHJvCIStPIGWH4LOsdweVFPwKMtk9ZgbID6sMdP0RpheXOQ5">Gorban A, Kegl B, Wunch D, Zinovyev A. (eds.) Principal Manifolds for Data Visualisation and Dimension Reduction. 2008. Lecture Notes in Computational Science and Engeneering 58, p.340.</a>
 
-<li>[Gorban A., Sumner N., Zinovyev A. Topological grammars for data approximation. 2007. Applied Mathematics Letters 20(4), 382-386.](http://arxiv.org/pdf/cs/0603090v2.pdf)
+<li><a href="http://arxiv.org/pdf/cs/0603090v2.pdf">Gorban A., Sumner N., Zinovyev A. Topological grammars for data approximation. 2007. Applied Mathematics Letters 20(4), 382-386.</a>
 
-<li>[Gorban A., Zinovyev A. Elastic Principal Graphs and Manifolds and their Practical Applications. 2005. Computing 75,359 -379](http://www.ihes.fr/~zinovyev/papers/elmapComputing.pdf)
+<li><a href="http://www.ihes.fr/~zinovyev/papers/elmapComputing.pdf">Gorban A., Zinovyev A. Elastic Principal Graphs and Manifolds and their Practical Applications. 2005. Computing 75,359 -379</a>
+
+<li><a href="http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=1223685">Gorban A.N., Zinovyev A.Y., Wunsch D.C. Application of The Method of Elastic Maps In Analysis of Genetic Texts. Proc. International Joint Conference on Neural Networks (IJCNN), Portland, Oregon, July 20-24, 2003.</a>
 
 <li>Gorban A.N., Zinovyev A. Yu. Method of Elastic Maps and its Applications in Data Visualization and Data Modeling. International Journal of Computing Anticipatory Systems, CHAOS. 2001. V. 12. PP. 353-369.
 
-<li>[Gorban A.N., Zinovyev A.Yu. Visualization of data by method of elastic maps and its applications in genomics, economics and sociology // Institut des Hautes Etudes Scientiques. - IHES Preprint, France. 2001. - M/01/36.](http://www.math.le.ac.uk/people/ag153/homepage/elmap.pdf)
+<li><a href="http://www.math.le.ac.uk/people/ag153/homepage/elmap.pdf">Gorban A.N., Zinovyev A.Yu. Visualization of data by method of elastic maps and its applications in genomics, economics and sociology // Institut des Hautes Etudes Scientiques. - IHES Preprint, France. 2001. - M/01/36.</a>
 
-<li>[Zinovyev A. Visualization of Multidimensional Data (in Russian). Krasnoyasrk: KGTU Publ., 2000, 168 p.](http://www.ihes.fr/~zinovyev/papers/ZinovyevBook.pdf)
+<li><a href="http://www.ihes.fr/~zinovyev/papers/ZinovyevBook.pdf">Zinovyev A. Visualization of Multidimensional Data (in Russian). Krasnoyasrk: KGTU Publ., 2000, 168 p.</a>
 
 </ol>
