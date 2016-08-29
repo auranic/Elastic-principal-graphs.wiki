@@ -1,8 +1,8 @@
 <ol>
 
-<li>[Gorban A.N., Mirkes E.M., Zinovyev A. Robust principal graphs for data approximation. Proceedings of European Conference on Data Analysis-2015, 2-4/9/2015, Colchester, UK.](http://arxiv.org/abs/1603.06828)
+<li><a href="http://arxiv.org/abs/1603.06828">Gorban A.N., Mirkes E.M., Zinovyev A. Robust principal graphs for data approximation. Proceedings of European Conference on Data Analysis-2015, 2-4/9/2015, Colchester, UK.</a>
 
-<li>[Gorban A.N. and Zinovyev A. Fast and user-friendly non-linear principal manifold learning by method of elastic maps. Proceedings of IEEE DSAA-2015 conference, 06-09/10/2015, Paris, France.](http://arxiv.org/pdf/1406.5550.pdf)
+<li><a href="http://arxiv.org/pdf/1406.5550.pdf">Gorban A.N. and Zinovyev A. Fast and user-friendly non-linear principal manifold learning by method of elastic maps. Proceedings of IEEE DSAA-2015 conference, 06-09/10/2015, Paris, France.</a>
 
 <li>[Zinovyev A. and Mirkes E. Data complexity measured by principal graphs. 2013. Computers and Mathematics with Applications 65:1471-1482.](http://www.ihes.fr/~zinovyev/papers/ZinovyevMirkes_CAMWA_2013.pdf)
 
