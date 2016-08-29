@@ -31,5 +31,5 @@ mml - vdaoengine.analysis.grammars.MetroMapLayout Java container object implemen
 
 "Metro map layout of the principal tree"
 
-<a href="">See example of a simple 2D branching data distribution with description of the output</a>.
+<a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise">Example of a simple 2D branching data distribution with description of the output</a>.
 
