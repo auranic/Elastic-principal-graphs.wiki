@@ -10,10 +10,16 @@ The required arguments are data matrix and the number of nodes in the tree.
 The output is
 
 NodePositions - coordinates of the constructed tree nodes in the data space
+
 Edges - two-column array of integers, each line specifies an edge in the graph
+
 ReportTable - table containing detailed report on constructing the graph
+
 cpg - vdaoengine.analysis.grammars.ComputePrincipalGraph Java container object with various service functions
+
 mml - vdaoengine.analysis.grammars.MetroMapLayout Java container object implementing the metro map layout algorithm
+
+
 
 computeElasticPrincipalTree function creates four figures: 
 
