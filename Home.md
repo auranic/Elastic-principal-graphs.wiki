@@ -30,7 +30,7 @@ Examples of [basic use of the Elastic principal graphs in Matlab are here](https
 
 [Human Genome Diversity Project, visualizing SNP profiles of human genomes](https://github.com/auranic/Elastic-principal-graphs/wiki/Human-Genome-Diversity-Project,-visualizing-SNP-profiles-of-human-genomes)
 
-##Bibliography on elastic principal graphs (see also [complete bibliography](https://github.com/auranic/Elastic-principal-graphs/wiki/Bibliography-on-the-elastic-principal-graphs-and-manifolds)
+##Bibliography on elastic principal graphs (see also [complete bibliography on application of elastic energy method](https://github.com/auranic/Elastic-principal-graphs/wiki/Bibliography-on-the-elastic-principal-graphs-and-manifolds))
 
 <ol>
 
