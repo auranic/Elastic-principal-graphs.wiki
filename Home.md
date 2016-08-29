@@ -4,7 +4,7 @@ Welcome to the Elastic Principal Graphs Matlab and Java Implementation wiki!
 
 <table border=0><tr><td><img width=150 src="https://upload.wikimedia.org/wikipedia/ru/e/e0/BranchingPrincipalComponents.gif" /></td> <td><a href="http://arxiv.org/pdf/1001.1122.pdf">Principal graphs are data approximators suitable for complex branching and non-linear data distributions</a>. </td></tr></table>
 
-Principal graphs are based on 
+Elastic principal graphs method id based on 
 
 <ol>
 <li>Minimizing the approximation error between data and the graph node positions in the data space while
@@ -12,7 +12,7 @@ Principal graphs are based on
 <li>Application of the <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammars</a> to find the most optimal structure of the approximating graph
 </ol>
 
-Principal graphs method is a generalization of the <a href="https://en.wikipedia.org/wiki/Elastic_map">method of elastic maps</a> for approximating <a href="https://books.google.fr/books?id=ssPPTzuUwigC&printsec=frontcover#v=onepage&q&f=false">principal manifolds</a>.
+Elastic principal graphs method is a generalization of the <a href="https://en.wikipedia.org/wiki/Elastic_map">method of elastic maps</a> for approximating <a href="https://books.google.fr/books?id=ssPPTzuUwigC&printsec=frontcover#v=onepage&q&f=false">principal manifolds</a>.
 
 ##Implementation and basic use
 
