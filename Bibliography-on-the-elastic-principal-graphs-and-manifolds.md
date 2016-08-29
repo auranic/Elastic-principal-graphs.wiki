@@ -21,6 +21,14 @@
 <ol>
 <li><a href="http://arxiv.org/pdf/1406.5550.pdf">Gorban A.N. and Zinovyev A. Fast and user-friendly non-linear principal manifold learning by method of elastic maps. Proceedings of IEEE DSAA-2015 conference, 06-09/10/2015, Paris, France.</a>
 
+<li><a href="http://bioinfo-out.curie.fr/projects/elmap/">Elastic map implementation in C++</a>
+
+<li><a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm">Java-applet for constructing 2D toy examples of principal graph-based data approximations</a>
+
+<li><a href="http://bioinfo-out.curie.fr/projects/vidaexpert/">ViDaExpert software page with tutorials and documentation</a>
+
+<li><a href="http://bioinfo-out.curie.fr/projects/vimida/">Java-applet for VIsualization of MIcroarray DAta using linear and non-linear principal components analysis </a>
+
 </ol>
 
 
@@ -47,10 +55,10 @@
 
 <li><a href="http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004571">Cohen PAD, Martignetti L, Robine S., Barillot E., Zinovyev A., Calzone L. Mathematical Modelling of Molecular Pathways Enabling Tumour Cell Invasion and Migration. 2015. PLoS Computational Biology 11(11):e1004571.</a>
 
-<li>Failmezger H., Jaegle B., Schrader A., Hlskamp M., Tresch
+<li><a href="http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003029">Failmezger H., Jaegle B., Schrader A., Hlskamp M., Tresch
 A. (2013) Semi-automated 3D leaf reconstruction and analysis
 of trichome patterning from light microscopic images. PLoS
-Computational Biology 9(4),e1003029.
+Computational Biology 9(4),e1003029.</a>
 
 
 <li>Shaban H., Tavoulari S.(2014) Identification of flow regime in
