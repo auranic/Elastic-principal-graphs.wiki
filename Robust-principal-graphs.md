@@ -10,17 +10,17 @@ Robust elastic principal graphs can resist certain amount of background noise ad
 
 These parameters can be set in the <a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm">Java applet for constructing non-linear approximations of 2D data, using various algorithm</a>. See detailed description of the meaning of the method parameters at <a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm">this page</a>.
 
-**<a href="https://en.wikipedia.org/wiki/Neural_gas#Growing_neural_gas>Growing Neural Gas (GNG)</a>**: ripening period is 300, edge lifetime is 88, step of winner learning is 0.05, step of neighbours learning is 0.0006, error decreasing after bisection %is 0.5,error forgetting ratio is 0.0005, maximal number of neurons is 100.
+**<a href="https://en.wikipedia.org/wiki/Neural_gas>Growing_neural_gas>Growing Neural Gas (GNG)</a>**: ripening period is 300, edge lifetime is 88, step of winner learning is 0.05, step of neighbours learning is 0.0006, error decreasing after bisection %is 0.5,error forgetting ratio is 0.0005, maximal number of neurons is 100.
 
 **<a href="https://en.wikipedia.org/wiki/Growing_self-organizing_map">Growing SOM (GSOM)</a>**: new node is added with the same curvature, maximal number of nodes is 500, half of neighbour B-spline width is 3.
 
-**Robust Growing SOM (RGSOM)**: new node is added with the same curvature, maximal number of nodes is 500, half of neighbour B-spline width is 3, robustness radius is 30.
+**<a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm#GSOM">Robust Growing SOM (RGSOM)</a>**: new node is added with the same curvature, maximal number of nodes is 500, half of neighbour B-spline width is 3, robustness radius is 30.
 
-**EM**: stretching module is 0.01, bending module is 0.05, new node is added with the same curvature, maximal number of nodes is 500.
+**<a href="https://en.wikipedia.org/wiki/Elastic_map">EM (Elastic Map)</a>**: stretching module is 0.01, bending module is 0.05, new node is added with the same curvature, maximal number of nodes is 500.
 
-**Robust EM (REM)**: stretching module is 0.01, bending module is 0.05, new node is added with the same curvature, maximal number of nodes is 500, robust radius is 30.
+**<a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm#REM">Robust EM (REM)</a>**: stretching module is 0.01, bending module is 0.05, new node is added with the same curvature, maximal number of nodes is 500, robust radius is 30.
 
-**Elastic principal graph**: stretching module is 0.001, bending module is 0.01, scaling exponent is 0, growing grammars "Add node and edge" and "Add node by edge bisection" applied twice and shrinking grammars "Delete leaf node" and "Delete edge by nodes union" applied once in each cycle, as described [in this paper](https://arxiv.org/abs/0809.0490), maximal number of nodes is 500.
+**<a href="http://arxiv.org/pdf/1001.1122.pdf">Elastic principal graph (PG)</a>**: stretching module is 0.001, bending module is 0.01, scaling exponent is 0, growing grammars "Add node and edge" and "Add node by edge bisection" applied twice and shrinking grammars "Delete leaf node" and "Delete edge by nodes union" applied once in each cycle, as described [in this paper](https://arxiv.org/abs/0809.0490), maximal number of nodes is 500.
 
-**Robust principal graph (RPG)**: stretching module is 0.001, bending module is 0.01, scaling exponent is 0, growing grammars "Add node and edge" and "Add node by edge bisection" applied twice and shrinking grammars "Delete leaf node" and "Delete edge by merging nodes" applied once in each cycle, maximal number of nodes is 500, the robustness radius is 20.
+**<a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm#RPT">Robust principal graph (RPG)</a>**: stretching module is 0.001, bending module is 0.01, scaling exponent is 0, growing grammars "Add node and edge" and "Add node by edge bisection" applied twice and shrinking grammars "Delete leaf node" and "Delete edge by merging nodes" applied once in each cycle, maximal number of nodes is 500, the robustness radius is 20.
 
