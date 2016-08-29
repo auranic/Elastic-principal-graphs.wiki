@@ -4,7 +4,7 @@ Welcome to the Elastic Principal Graphs Matlab and Java Implementation wiki!
 
 <img src="https://upload.wikimedia.org/wikipedia/ru/e/e0/BranchingPrincipalComponents.gif" />
 
-Principal graphs are data approximators suitable for complex branching data distributions. Principal graphs are based on 
+<a href="http://arxiv.org/pdf/1001.1122.pdf">Principal graphs are data approximators suitable for complex branching and non-linear data distributions</a>. Principal graphs are based on 
 
 <ol>
 <li>Optimization of <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-energy-of-graph-embedding-into-a-multidimensional-space">elastic energy</a> of the graph embedding into a multidimensional space 
