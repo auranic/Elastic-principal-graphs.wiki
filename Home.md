@@ -16,7 +16,9 @@ Principal graphs method is a generalization of the <a href="https://en.wikipedia
 
 ##Implementation and basic use
 
-The method of elastic principal graphs is currently implemented in Java as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">A.Zinovyev</a>. In this repository you find a Matlab interface to VDAOEngine, allowing creating graphical output and plotting: in particular, creating <a href="">Metro Map layout of a principal tree</a>.
+The method of elastic principal graphs is currently implemented in Java as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">A.Zinovyev</a>. 
+
+In this repository you find a Matlab interface to VDAOEngine, allowing creating graphical output and plotting: in particular, creating <a href="">Metro Map layout of a principal tree</a>.
 
 Examples of [basic use of the Elastic principal graphs in Matlab are here](https://github.com/auranic/Elastic-principal-graphs/wiki/Basic-use-of-Elastic-Principal-Graphs-Matlab-package).
 
