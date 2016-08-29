@@ -21,7 +21,7 @@ mml - vdaoengine.analysis.grammars.MetroMapLayout Java container object implemen
 
 
 
-computeElasticPrincipalTree function creates four figures: 
+**computeElasticPrincipalTree** function creates four figures: 
 
 "MSE and Elastic energy plot" shows the dynamics of data approximation and elastic energy term during principal tree construction.
 
