@@ -1,3 +1,5 @@
+### Elastic principal trees
+
 One of the simplest type of the principal graphs are graphs having no loops, called principal trees. All possible trees can be generated from the simplest graph containing one single edge, using "Add a node to a node"+"Bisect an edge" <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammar</a>.
 
 To construct default elastic principal tree for a data matrix, containing n rows (objects) and m columns (variables), it is sufficient to run
