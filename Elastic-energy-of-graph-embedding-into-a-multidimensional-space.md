@@ -5,4 +5,4 @@ Elastic energy of a graph is a special type of penalty of embedding a graph into
 <li>U<sub>R</sub> - deviation from harmonic embedding, where harmonicity assumes that the center of each graph's star is the mean point of this star's leaves.
 </ol>
 
-<img width=600 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/ElasticEnergyFormula.png" />
+<img width=400 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/ElasticEnergyFormula.png" />
