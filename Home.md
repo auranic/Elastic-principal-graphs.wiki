@@ -28,12 +28,20 @@ Examples of [basic use of the Elastic principal graphs in Matlab are here](https
 
 ##Bibliography on elastic principal graphs
 
-1) [Gorban A.N., Zinovyev A. 2010. Principal manifolds and graphs in practice: from molecular biology to dynamical systems. Int J Neural Syst 20(3):219-32.](http://arxiv.org/pdf/1001.1122.pdf)
+<ol>
 
-2) [Gorban AN and Zinovyev AY. Principal Graphs and Manifolds. In Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods and Techniques (eds. Olivas E.S., Guererro J.D.M., Sober M.M., Benedito J.R.M., Lopes A.J.S.). Information Science Reference, September 4, 2009.](https://arxiv.org/ftp/arxiv/papers/0809/0809.0490.pdf)
+<li>[Gorban A.N., Mirkes E.M., Zinovyev A. Robust principal graphs for data approximation. Proceedings of European Conference on Data Analysis-2015, 2-4/9/2015, Colchester, UK.](http://arxiv.org/abs/1603.06828)
 
-3) [Gorban A, Sumner N, Zinovyev A. Beyond The Concept of Manifolds: Principal Trees, Metro Maps, and Elastic Cubic Complexes. 2008. Lecture Notes in Computational Science and Engeneering 58: 223-240.](http://www.ihes.fr/~zinovyev/papers/9MainGorbanKeglWunschZin.pdf)
+<li>[Zinovyev A. and Mirkes E. Data complexity measured by principal graphs. 2013. Computers and Mathematics with Applications 65:1471-1482.](http://www.ihes.fr/~zinovyev/papers/ZinovyevMirkes_CAMWA_2013.pdf)
 
-4) [Gorban A., Sumner N., Zinovyev A. Topological grammars for data approximation. 2007. Applied Mathematics Letters 20(4), 382-386.](http://arxiv.org/pdf/cs/0603090v2.pdf)
+<li> [Gorban A.N., Zinovyev A. 2010. Principal manifolds and graphs in practice: from molecular biology to dynamical systems. Int J Neural Syst 20(3):219-32.](http://arxiv.org/pdf/1001.1122.pdf)
 
-5) [Gorban A., Zinovyev A. Elastic Principal Graphs and Manifolds and their Practical Applications. 2005. Computing 75,359 -379](http://www.ihes.fr/~zinovyev/papers/elmapComputing.pdf)
+<li> [Gorban AN and Zinovyev AY. Principal Graphs and Manifolds. In Handbook of Research on Machine Learning Applications and Trends: Algorithms, Methods and Techniques (eds. Olivas E.S., Guererro J.D.M., Sober M.M., Benedito J.R.M., Lopes A.J.S.). Information Science Reference, September 4, 2009.](https://arxiv.org/ftp/arxiv/papers/0809/0809.0490.pdf)
+
+<li> [Gorban A, Sumner N, Zinovyev A. Beyond The Concept of Manifolds: Principal Trees, Metro Maps, and Elastic Cubic Complexes. 2008. Lecture Notes in Computational Science and Engeneering 58: 223-240.](http://www.ihes.fr/~zinovyev/papers/9MainGorbanKeglWunschZin.pdf)
+
+<li> [Gorban A., Sumner N., Zinovyev A. Topological grammars for data approximation. 2007. Applied Mathematics Letters 20(4), 382-386.](http://arxiv.org/pdf/cs/0603090v2.pdf)
+
+<li> [Gorban A., Zinovyev A. Elastic Principal Graphs and Manifolds and their Practical Applications. 2005. Computing 75,359 -379](http://www.ihes.fr/~zinovyev/papers/elmapComputing.pdf)
+
+</ol>
