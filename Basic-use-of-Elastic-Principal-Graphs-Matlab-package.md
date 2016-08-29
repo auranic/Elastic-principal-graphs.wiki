@@ -1,4 +1,4 @@
-### Elastic principal trees
+## Elastic principal trees
 
 One of the simplest type of the principal graphs are graphs having no loops, called principal trees. All possible trees can be generated from the simplest graph containing one single edge, using "Add a node to a node"+"Bisect an edge" <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammar</a>.
 
@@ -32,4 +32,17 @@ mml - vdaoengine.analysis.grammars.MetroMapLayout Java container object implemen
 "Metro map layout of the principal tree"
 
 <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise">Example of a simple 2D branching data distribution with description of the output</a>.
+
+-----
+
+### Optional arguments
+
+_Changing the elastic coefficients of the graph_
+
+_Robust elastic principal graph_
+
+_Modifying graph construction parameters_
+
+
+
 
