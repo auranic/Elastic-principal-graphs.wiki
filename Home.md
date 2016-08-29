@@ -7,8 +7,8 @@ Welcome to the Elastic Principal Graphs Matlab and Java Implementation wiki!
 Principal graphs are based on 
 
 <ol>
-<li>Minimizing the approximation error between data and the graph node positions in the data space
-<li>Optimization of <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-energy-of-graph-embedding-into-a-multidimensional-space">elastic energy</a> of the graph embedding into a multidimensional space 
+<li>Minimizing the approximation error between data and the graph node positions in the data space while
+<li>Penalizing <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-energy-of-graph-embedding-into-a-multidimensional-space">the elastic energy</a> of the graph embedding into a multidimensional space 
 <li>Application of the <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammars</a> to find the most optimal structure of the approximating graph
 </ol>
 
