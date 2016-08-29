@@ -24,10 +24,11 @@ Examples of [basic use of the Elastic principal graphs in Matlab are here](https
 
 ##Examples of elastic principal graph construction
 
-###[Two dimensional tree like data distribution, with and without noise](https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise)
+[Two dimensional tree like data distribution, with and without noise](https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise)
 
-###[Iris example, visualizing several classes of data](https://github.com/auranic/Elastic-principal-graphs/wiki/Iris-example,-visualizing-several-classes-of-data)
-###[Human Genome Diversity Project, visualizing SNP profiles of human genomes](https://github.com/auranic/Elastic-principal-graphs/wiki/Human-Genome-Diversity-Project,-visualizing-SNP-profiles-of-human-genomes)
+[Iris example, visualizing several classes of data](https://github.com/auranic/Elastic-principal-graphs/wiki/Iris-example,-visualizing-several-classes-of-data)
+
+[Human Genome Diversity Project, visualizing SNP profiles of human genomes](https://github.com/auranic/Elastic-principal-graphs/wiki/Human-Genome-Diversity-Project,-visualizing-SNP-profiles-of-human-genomes)
 
 ##Bibliography on elastic principal graphs (see also [complete bibliography](https://github.com/auranic/Elastic-principal-graphs/wiki/Bibliography-on-the-elastic-principal-graphs-and-manifolds)
 
