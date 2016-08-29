@@ -24,7 +24,7 @@ Examples of [basic use of the Elastic principal graphs in Matlab are here](https
 
 ##Examples of elastic principal graph construction
 
-[Two dimensional tree like data distribution, with and without noise](https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise)
+[Two dimensional branching data distribution, with and without noise](https://github.com/auranic/Elastic-principal-graphs/wiki/2D-branching-data-distribution-example,-with-and-without-noise)
 
 [Iris example, visualizing several classes of data](https://github.com/auranic/Elastic-principal-graphs/wiki/Iris-example,-visualizing-several-classes-of-data)
 
