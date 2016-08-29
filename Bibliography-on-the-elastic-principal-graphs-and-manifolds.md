@@ -43,4 +43,32 @@
 
 <li><a href="http://www.math.le.ac.uk/people/ag153/homepage/elmap.pdf">Gorban A.N., Zinovyev A.Yu. Visualization of data by method of elastic maps and its applications in genomics, economics and sociology // Institut des Hautes Etudes Scientiques. - IHES Preprint, France. 2001. - M/01/36.</a>
 
+<li><a href="https://arxiv.org/pdf/1504.06273.pdf">Calzone L, Barillot E, Zinovyev A. Predicting genetic interactions from Boolean models of biological networks. Integr Biol (Camb) 2015 May 11.</a>
+
+<li><a href="http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004571">Cohen PAD, Martignetti L, Robine S., Barillot E., Zinovyev A., Calzone L. Mathematical Modelling of Molecular Pathways Enabling Tumour Cell Invasion and Migration. 2015. PLoS Computational Biology 11(11):e1004571.</a>
+
+<li>Failmezger H., Jaegle B., Schrader A., Hlskamp M., Tresch
+A. (2013) Semi-automated 3D leaf reconstruction and analysis
+of trichome patterning from light microscopic images. PLoS
+Computational Biology 9(4),e1003029.
+
+
+<li>Shaban H., Tavoulari S.(2014) Identification of flow regime in
+vertical upward airwater pipe flow using differential pressure
+signals and elastic maps, International Journal of Multiphase
+Flow 61, 62–72.
+
+<li>Resta M. (2010) Portfolio optimization through elastic maps:
+Some evidence from the Italian stock exchange. KnowledgeBased
+Intelligent Information and Engineering Systems, B.
+Apolloni, R.J. Howlett and L. Jain (eds.), Lecture Notes
+in Computer Science 4693, Springer: Berlin Heidelberg,
+635–641.
+
+<li>Chacon M., Levano M., Allende H, Nowak H (2007) Detection ´
+of gene expressions in microarrays by applying iteratively
+elastic neural net. In: B. Beliczynski et al. (Eds.). Lecture
+Notes in Computer Sciences, Springer: Berlin Heidelberg
+4432, 355–363
+
 </ol>
