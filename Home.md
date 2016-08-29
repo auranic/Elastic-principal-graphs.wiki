@@ -1,9 +1,19 @@
-Welcome to the Elastic Principal Graphs wiki!
+Welcome to the Elastic Principal Graphs Matlab and Java Implementation wiki!
 
 ##Introduction
 
-Principal graphs are data approximators suitable for complex branching data distributions.
+Principal graphs are data approximators suitable for complex branching data distributions. Principal graphs are based on 
 
+<ol>
+<li>Optimization of <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-energy-of-graph-embedding-into-a-multidimensional-space">elastic energy</a> of the graph embedding into a multidimensional space 
+<li>Application of the <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammars</a> to find the most optimal structure of the approximating graph
+</ol>
+
+Principal graphs method is a generalization of the <a href="https://en.wikipedia.org/wiki/Elastic_map">method of elastic maps</a> for approximating <a href="https://books.google.fr/books?id=ssPPTzuUwigC&printsec=frontcover#v=onepage&q&f=false">principal manifolds</a>.
+
+##Implementation
+
+The method of elastic principal graphs is currently implemented in Java as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">A.Zinovyev</a>. In this repository you find a Matlab interface to VDAOEngine, allowing creating of graphical output and, in particular, creating <a href="">Metro Map layout of a principal tree</a>.
 
 ##Examples of elastic principal graph construction
 
