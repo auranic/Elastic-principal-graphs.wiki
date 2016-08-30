@@ -1,1 +1,4 @@
-xx
+For this example we use already reduced by Principal Component Analysis data from [HGDP](http://www.hagsc.org/hgdp/files.html) containig information on 1043 individuals from 53 historically native population from 7 large geographical regions (Africa, Near East, Europe, South Central Asia, East Asia, America, Oceania).
+
+The objective of this example is to show application of a hybrid learning of an elastic principal tree in several epochs, such that the result of learning in one epoch serves as initialization of the graph for the next epoch. Here we will use combination of the standard algorithm of elastic principal trees which will capture the global structure of the data. Aftwerwards we will apply [robust elastic principal tree algorithm](https://github.com/auranic/Elastic-principal-graphs/wiki/Robust-principal-graphs) in order to better learn the local details of data distribution.
+
