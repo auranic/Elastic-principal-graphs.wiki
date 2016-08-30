@@ -23,7 +23,7 @@ and draw the graph together with pie-charts showing distribution of data point c
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
     lcm = drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels);
 
-<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide2.png" />
+<img width=400 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide2.png" />
 
 The coloring of classes in this plot is random. Let us assign specific colors to classes of points:
 
@@ -35,6 +35,6 @@ The coloring of classes in this plot is random. Let us assign specific colors to
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
     drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels,'LabelColorMap',lcm);
 
-<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide3.png" />
+<img width=400 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide3.png" />
 
 
