@@ -80,3 +80,14 @@ This time the principal tree fits both the global distribution of the data (geog
 
 Finally, let us project the principal tree in the PCA plot together with data points.
 
+    [LabelColorMap,graph, TaxonMap] = drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations);
+    close all;
+    drawPieChartsProc(NodePositions,TaxonMap,labelNations,'LabelColorMap',lcm,'ScaleCharts',1);
+    drawGraph2D(NodePositions,Edges,'NodeSizes',zeros(size(NodePositions,1),1),'ShowClusterNumbers',0);
+    for i=1:size(hgdp,1) 
+      if ~strcmp(labelNations(i),'_') 
+        plot(hgdp(i,1),hgdp(i,2),'ks','MarkerFaceColor',lcm(char(labelNations(i)))); hold on; 
+      end; 
+    end;
+
+<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/HGDP_SNP/Slide5.png" />
