@@ -11,7 +11,7 @@ Construct an elastic principal tree with 20 nodes (it is slightly more that 17 w
 
     [NodePositions,Edges] = computeElasticPrincipalTree(irisz,20);
 
-<img src="" />
+<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide1.png" />
 
 Now recompute the metro map layout
 
@@ -23,6 +23,8 @@ and draw the graph together with pie-charts showing distribution of data point c
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
     lcm = drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels);
 
+<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide2.png" />
+
 The coloring of classes in this plot is random. Let us assign specific colors to classes of points:
 
     lcm('Iris-setosa') = [1 0 0]; % Setosa will be red
@@ -33,5 +35,6 @@ The coloring of classes in this plot is random. Let us assign specific colors to
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
     drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels,'LabelColorMap',lcm);
 
+<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide3.png" />
 
 
