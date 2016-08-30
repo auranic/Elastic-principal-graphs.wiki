@@ -1,6 +1,6 @@
 ## 2D toy example of a uniformly sampled branching pattern
 
-We will approximate a toy example of the branching data distribution
+We will approximate a toy example of a branching data distribution
 
     data = load('test_data\tree23\tree23.data'); 
     plot(data(:,1),data(:,2),'ko','MarkerSize',5);
