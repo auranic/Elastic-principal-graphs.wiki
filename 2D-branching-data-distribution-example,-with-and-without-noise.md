@@ -2,7 +2,8 @@
 
 We will approximate a toy example of the branching data distribution
 
-    data = load('test_data\tree23\tree23.data'); plot(data(:,1),data(:,2),'ko','MarkerSize',5);
+    data = load('test_data\tree23\tree23.data'); 
+    plot(data(:,1),data(:,2),'ko','MarkerSize',5);
 
 <img width=300 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide1.PNG" />
 
@@ -48,7 +49,8 @@ For more details on metro map layout, read the article <a href="http://www.ihes.
 
 Now let us add some background noise to the pattern to be approximated:
 
-    data_noise = load('test_data\tree23\tree23_noise.data'); plot(data_noise(:,1),data_noise(:,2),'ko','MarkerSize',5);
+    data_noise = load('test_data\tree23\tree23_noise.data'); 
+    plot(data_noise(:,1),data_noise(:,2),'ko','MarkerSize',5);
 
 <img width=300 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide4.PNG" />
 
