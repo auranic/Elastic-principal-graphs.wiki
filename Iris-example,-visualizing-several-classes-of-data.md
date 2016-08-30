@@ -20,8 +20,8 @@ Now recompute the metro map layout
 and draw the graph together with pie-charts showing distribution of data point class labels. Note that the labeling should be a row-vector of strings.
 
     close all; 
-    drawGraph2D(NodesMM,Eddges,'ShowClusterNumbers',0); 
-    lcm = drawPieCharts(NodePositions,Edges,irisz,pointlabels);
+    drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
+    lcm = drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels);
 
 The coloring of classes in this plot is random. Let us assign specific colors to classes of points:
 
@@ -30,8 +30,8 @@ The coloring of classes in this plot is random. Let us assign specific colors to
     lcm('Iris-virginica') = [0 0 1]; % Virginica will be blue
 
     close all; 
-    drawGraph2D(NodesMM,Eddges,'ShowClusterNumbers',0); 
-    drawPieCharts(NodePositions,Edges,irisz,pointlabels,'LabelColorMap',lcm);
+    drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
+    drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels,'LabelColorMap',lcm);
 
 
 
