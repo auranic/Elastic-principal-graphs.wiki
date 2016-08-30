@@ -1,9 +1,37 @@
 In this example, we show how to visualize distribution of data point class labels on top of the metro map layout of the principal tree.
 
-First, load the data from a tab-delimited table
+First, load the data from a tab-delimited table, convert numerical data to z-scores
 
-    iristable = importdata('test_data\iris\iris.txt'); iris = iristable.data;
+    iristable = importdata('test_data\iris\iris.txt'); 
+    iris = iristable.data;
+    irisz = zscore(iris);
+    pointlabels = (iristable.textdata(2:end,1))';
 
-Construct a principal tree with 40 nodes.
+Construct an elastic principal tree with 20 nodes (it is slightly more that 17 which seems to be optimal from the Complexity/Accuracy plot).
+
+    [NodePositions,Edges] = computeElasticPrincipalTree(irisz,20);
+
+<img src="" />
+
+Now recompute the metro map layout
+
+    NodesMM = computeMetroMapLayout(NodePositions,Edges);
+
+and draw the graph together with pie-charts showing distribution of data point class labels. Note that the labeling should be a row-vector of strings.
+
+    close all; 
+    drawGraph2D(NodesMM,Eddges,'ShowClusterNumbers',0); 
+    lcm = drawPieCharts(NodePositions,Edges,irisz,pointlabels);
+
+The coloring of classes in this plot is random. Let us assign specific colors to classes of points:
+
+    lcm('Iris-setosa') = [1 0 0]; % Setosa will be red
+    lcm('Iris-versicolor') = [0 1 0]; % Versicolor will be green
+    lcm('Iris-virginica') = [0 0 1]; % Virginica will be blue
+
+    close all; 
+    drawGraph2D(NodesMM,Eddges,'ShowClusterNumbers',0); 
+    drawPieCharts(NodePositions,Edges,irisz,pointlabels,'LabelColorMap',lcm);
+
 
 
