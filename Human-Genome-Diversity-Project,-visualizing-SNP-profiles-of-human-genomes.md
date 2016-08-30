@@ -1,9 +1,5 @@
 For this example we use already reduced by Principal Component Analysis data from [HGDP](http://www.hagsc.org/hgdp/files.html) containig information on 1043 individuals from 53 historically native population from 7 large geographical regions (Africa, Near East, Europe, South Central Asia, East Asia, America, Oceania).
 
-These data are usually shown in projection onto the first two principal components:
-
-<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/HGDP_SNP/PCAplot.png" />
-
 The objective of this example is to show application of a hybrid learning of an elastic principal tree in several epochs, such that the result of learning in one epoch serves as initialization of the graph for the next epoch. Here we will use combination of the standard algorithm of elastic principal trees which will capture the global structure of the data. Aftwerwards we will apply [robust elastic principal tree algorithm](https://github.com/auranic/Elastic-principal-graphs/wiki/Robust-principal-graphs) in order to better learn the local details of data distribution.
 
     hgdptable = importdata('test_data/HGDP_SNP/hgdp_PC3_annotated.txt');
@@ -27,6 +23,17 @@ Now we will prepare such a coloring of data points that different geographical r
     lcm('Sardinian') = [0 1 0]; lcm('Tuscan') = [0.1 1 0.1]; lcm('Italian') = [0.3 1 0.1]; 
     lcm('Basque') = [0 0.9 0]; lcm('French') = [0 0.8 0]; lcm('Orcadian') = [0 0.6 0];
     lcm('Russian') = [0.1 1 0]; lcm('Adygei') = [0 0.8 0.3];
+
+
+These data are usually shown in projection onto the first two principal components:
+
+    for i=1:size(hgdp,1) 
+      if ~strcmp(labelNations(i),'_') 
+        plot(hgdp(i,1),-hgdp(i,2),'ks','MarkerFaceColor',lcm(char(labelNations(i)))); hold on; 
+      end; 
+    end;
+
+<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/HGDP_SNP/PCAplot.png" />
 
 Now, we construct the standard elastic principal tree and visualize it using Metro Map Layout. We explicitly specify the values of elasticity coefficients ep (for stretching) and rp (for deviation from harmonicity).
 
