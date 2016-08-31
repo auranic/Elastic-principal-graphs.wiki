@@ -55,6 +55,7 @@ It means that if exists such a j that **Links(i)(j)=k** then nodes with numbers 
 
 ###  Main algorithm
 
+
 1. Initializing the current graph embedding **G**
 
 Choice between several strategies is possible, among them are
