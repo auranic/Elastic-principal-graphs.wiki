@@ -91,6 +91,6 @@ After choosing the intial configuration the graph embedding **G** is optimized.
 
 2.4. Calculate fraction of unexplained variance: FVU = fvu(Nodes, Links,X).
 
-2.5. If FVU \< Accuracy or nNodes \> maxNumberOfNodes then stop algorithm.
+2.5. If FVU\<**Accuracy** or Number of **Nodes**\>=maximumNumberOfNodes then stop algorithm.
 
 
