@@ -61,7 +61,7 @@ The result of this code is also not satisfactory. Though the principal tree now 
 
 Now let us combine two strategies (global and local robust) in one algorithm, constructing first the standard principal tree with relatively high elasticity coefficients, and use this configuration as the initial position to learn the local details of the data distribution. File [parametersTwoStageRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersTwoStageRobustElasticPrincipalTree.m) describes two such epochs for training the principal tree. Notice that we have to specify the number of nodes to be learned separately for each epoch (second function argument).
 
-    [NodePositions,Edges] = computeElasticPrincipalTree(hgdp,[30,30],'ParameterSet',@parametersRobustElasticPrincipalTree);
+    [NodePositions,Edges] = computeElasticPrincipalTree(hgdp,[30,30],'ParameterSet',@parametersTwoStageRobustElasticPrincipalTree);
     close all;
     NodesMM = computeMetroMapLayout(NodePositions,Edges);
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0);
