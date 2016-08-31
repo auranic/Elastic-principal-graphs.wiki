@@ -72,7 +72,8 @@ Choice between several strategies is possible, among them are
 
 After choosing the intial configuration the graph embedding **G** is optimized.
 
-2. Main loop of the growing principal graph.
+
+2.Main loop of the growing principal graph.
 
 2.1. Step <- 1
 
