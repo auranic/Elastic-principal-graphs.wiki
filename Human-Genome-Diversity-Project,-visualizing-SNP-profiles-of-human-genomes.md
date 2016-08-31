@@ -55,7 +55,7 @@ Now let us try to use the robust version of the elastic principal graph. The [pa
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0);
     drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,'LabelColorMap',lcm);
 
-The result of this code is also not satisfactory. Though the principal tree now is able to follow the local structure of the data distribution, it describes it only locally, where the density of the data is highest. The robust elastic principal tree is not able to pass the gaps in the data distribution larger than the robustness radius, because the distant points do not influence the change of the node positions and not visible to the tree.
+The result of this code is also not satisfactory. Though the principal tree now is able to follow the local structure of the data distribution, it describes it only in one particular region, where the density of the data is the highest. The robust elastic principal tree is not able to pass the gaps in the data distribution larger than the robustness radius, because the distant points do not influence the change of the node positions and not visible to the tree.
 
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/HGDP_SNP/Slide2.png" />
 
