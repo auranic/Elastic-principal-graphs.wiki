@@ -1,5 +1,3 @@
-## Algorithm for constructing elastic principal graphs
-
 ### Input data for the algorithm
 
 **X** is the data matrix. Rows correspond to data points, columns to variables.
