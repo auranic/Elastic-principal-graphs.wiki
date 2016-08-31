@@ -79,7 +79,7 @@ After choosing the intial configuration the graph embedding **G** is optimized.
 
 2.2. For each grammar **Grammar** from the **GrammarSet**
 
-2.2.1. Apply all possible transformations of **Grammar** to the current graph embedding **G**. This gives a set of **k** tentative graph embeddings. 
+2.2.1. Apply all possible transformations of **G** using all possible operations from **Grammar** to the current graph embedding **G**. This gives a set of **k** tentative graph embeddings **{GTentative}**. 
 
 2.2.2. Optimize all **k** tentative graph embeddings, select the one **GTentativeOptimal** giving the minimum energy value (MSE+elastic energy penalty).
 
