@@ -17,7 +17,7 @@
 _Settings for the graph grammar set_
 
 A set of graph grammars must be defined, each of which contains a set of graph grammar operations.
-Each operation is a transformation of the graph, which can be parametrized by the current graph embedding and the data points.
+Each operation is a transformation of the graph, which can be parametrized by the current graph embedding **G** and **X**.
 
 For constructing elastic principal trees, one grammar "Grow" or two grammars "Grow" and "Shrink" can be used.
 
