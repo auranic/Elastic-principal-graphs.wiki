@@ -42,7 +42,7 @@ _Changing the elastic coefficients of the graph_
 'EP', double - coefficient of elastic stretching of the graph
 'RP', double - penalty coefficient for deviation from harmonicity
 
-Example: Setting stretching penalty to 0.01 and deviation from harmonicity penalty to 0.1
+**Example**: Setting stretching penalty to 0.01 and deviation from harmonicity penalty to 0.1
 
      computeElasticPrincipalTree(data,20,'EP',0.01,'RP',0.1);
 
@@ -57,7 +57,7 @@ Examples of the functions setting the parameters
 
 [parametersTwoStageRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersTwoStageRobustElasticPrincipalTree.m)
 
-Example: using robust elastic principal graph algorithm instead of the default global one
+**Example**: using robust elastic principal graph algorithm instead of the default global one
      
      computeElasticPrincipalTree(data,40,'ParameterSet',@parametersRobustElasticPrincipalTree);
 
@@ -67,6 +67,6 @@ _Reducing dimension of the dataset_
 
 This option allows reducing projecting the dataset into the subspace spanned by first M principal components, before constructing the principal graph.
 
-Example: reduce dimension of the data to 50 before applying the principal tree algorithm
+**Example**: reduce dimension of the data to 50 before applying the principal tree algorithm
 
      computeElasticPrincipalTree(data,30,'ReduceDimension',50);
