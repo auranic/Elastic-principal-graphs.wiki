@@ -31,18 +31,42 @@ mml - vdaoengine.analysis.grammars.MetroMapLayout Java container object implemen
 
 "Metro map layout of the principal tree"
 
-<a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Two-dimensional-tree-like-data-distribution,-with-and-without-noise">Example of a simple 2D branching data distribution with description of the output</a>.
+<a href="https://github.com/auranic/Elastic-principal-graphs/wiki/2D-branching-data-distribution-example,-with-and-without-noise">Example of a simple 2D branching data distribution with description of the output</a>.
 
 -----
 
-### Optional arguments
+### Optional arguments, passed through varargin pairs
 
 _Changing the elastic coefficients of the graph_
 
-_Robust elastic principal graph_
+'EP', double - coefficient of elastic stretching of the graph
+'RP', double - penalty coefficient for deviation from harmonicity
 
-_Modifying graph construction parameters_
+Example: Setting stretching penalty to 0.01 and deviation from harmonicity penalty to 0.1
 
+     computeElasticPrincipalTree(data,20,'EP',0.01,'RP',0.1);
 
+_Setting parameters of the algorithm_
 
+'ParameterSet', @parameterFunction
 
+Examples of the functions setting the parameters
+[parametersDefaultPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersDefaultPrincipalTree.m)
+
+[parametersRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersRobustElasticPrincipalTree.m)
+
+[parametersTwoStageRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersTwoStageRobustElasticPrincipalTree.m)
+
+Example: using robust elastic principal graph algorithm instead of the default global one
+     
+     computeElasticPrincipalTree(data,40,'ParameterSet',@parametersRobustElasticPrincipalTree);
+
+_Reducing dimension of the dataset_
+
+'Reduce dimension', integer
+
+This option allows reducing projecting the dataset into the subspace spanned by first M principal components, before constructing the principal graph.
+
+Example: reduce dimension of the data to 50 before applying the principal tree algorithm
+
+     computeElasticPrincipalTree(data,30,'ReduceDimension',50);
