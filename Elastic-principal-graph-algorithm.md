@@ -83,7 +83,7 @@ After choosing the intial configuration the graph embedding **G** is optimized.
 
 2.2.2. Optimize all **k** tentative graph embeddings
 
-2.2.3. Select the one **GTentativeOptimal** having the minimum energy value Energy(**GTentativeOptimal**)=MSE+[elastic energy penalty](https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-energy-of-graph-embedding-into-a-multidimensional-space) -> min among all **{GTentative}**.
+2.2.3. Select the one **GTentativeOptimal** from **{GTentative}** having the minimum energy value Energy(**GTentativeOptimal**)=MSE+[elastic energy penalty](https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-energy-of-graph-embedding-into-a-multidimensional-space) -> min among all **{GTentative}**.
 
 2.2.4. Assign **G**<-**GTentativeOptimal**
 
