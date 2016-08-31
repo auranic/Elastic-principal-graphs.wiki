@@ -64,7 +64,7 @@ Choice between several strategies is possible, among them are
 
 1.2. Initialize with 2 nodes and one edge 
 
-1.2.1. Two nodes within the most dense region of the data space
+1.2.1. Two close data points within the most dense region of the data space
 
 1.2.2. Two nodes positioned on a fragment of the first principal component
 
