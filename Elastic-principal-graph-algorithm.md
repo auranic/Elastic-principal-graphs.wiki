@@ -24,7 +24,7 @@ For constructing elastic principal trees, one grammar "Grow" or two grammars "Gr
 **Grow grammar** consists of two operations: 
 <ul>
 <li>“Add a node and an edge to an existing node”
-<li>“Add a node by bisecting and existing edge”.
+<li>“Add a node by bisecting an existing edge”.
 </ul>
 
 **Shrink grammar** consists of two operations: 
