@@ -9,7 +9,7 @@ Elastic principal graphs method id based on
 <ol>
 <li>Minimizing the approximation error between data and the graph node positions in the data space while
 <li>Penalizing <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-energy-of-graph-embedding-into-a-multidimensional-space">the elastic energy</a> of the graph embedding; and 
-<li>Application of the <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammars</a> to find the most optimal structure of the approximating graph (see <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-principal-graph-algorithm">the main elastic principal graph algorithm description</a>)
+<li>Application of the <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammars</a> to find the most optimal structure of the approximating graph (see <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Elastic-principal-graph-algorithm">the main elastic principal graph algorithm pseudocode description</a>)
 </ol>
 
 Elastic principal graphs method is a generalization of the <a href="https://en.wikipedia.org/wiki/Elastic_map">method of elastic maps</a> for approximating <a href="https://books.google.fr/books?id=ssPPTzuUwigC&printsec=frontcover#v=onepage&q&f=false">principal manifolds</a>.
