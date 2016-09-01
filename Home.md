@@ -2,7 +2,7 @@ Welcome to the Elastic Principal Graphs Matlab and Java Implementation wiki!
 
 ##Introduction
 
-<table border=0><tr><td><img width=150 src="https://upload.wikimedia.org/wikipedia/ru/e/e0/BranchingPrincipalComponents.gif" /></td> <td><a href="http://arxiv.org/pdf/1001.1122.pdf">Principal graphs are data approximators suitable for complex branching and non-linear data distributions. The method includes construction of principal trees, principal curves, principal closed curves.</a>. </td></tr></table>
+<table border=0><tr><td><img width=150 src="https://upload.wikimedia.org/wikipedia/ru/e/e0/BranchingPrincipalComponents.gif" /></td> <td><a href="http://arxiv.org/pdf/1001.1122.pdf">Principal graphs are data approximators suitable for complex branching and non-linear data distributions. The method includes construction of _principal trees_, _principal curves_, _principal closed curves_.</a> </td></tr></table>
 
 Elastic principal graphs method id based on 
 
