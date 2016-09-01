@@ -1,6 +1,6 @@
 ## Elastic principal trees
 
-One of the simplest type of the principal graphs are graphs having no loops, called principal trees. All possible trees can be generated from the simplest graph containing one single edge, using "Add a node to a node"+"Bisect an edge" <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammar</a>.
+One of the simplest but non-trivial types of the principal graphs are graphs having no loops, called principal trees. All possible trees can be generated from the simplest graph containing one single edge, using "Add a node to a node"+"Bisect an edge" <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Graph-grammars-for-finding-the-optimal-graph-structure-approximating-the-data">graph grammar</a>. For even more simple grammars constructing principal curves and circles, see the section "Elastic principal graphs" below.
 
 To construct default elastic principal tree for a data matrix, containing n rows (objects) and m columns (variables), it is sufficient to run
 
@@ -18,8 +18,6 @@ ReportTable - table containing detailed report on constructing the graph
 cpg - vdaoengine.analysis.grammars.ComputePrincipalGraph Java container object with various service functions
 
 mml - vdaoengine.analysis.grammars.MetroMapLayout Java container object implementing the metro map layout algorithm
-
-
 
 **computeElasticPrincipalTree** function creates four figures: 
 
@@ -70,3 +68,19 @@ This option allows reducing projecting the dataset into the subspace spanned by 
 **Example**: reduce dimension of the data to 50 before applying the principal tree algorithm
 
      computeElasticPrincipalTree(data,30,'ReduceDimension',50);
+
+-----
+
+## Elastic principal graphs
+
+Two non-branching types of principal graphs have been implemented in the package together with principal trees. They are **principal curves** and ''principal circles'' (**principal closed curves**). 
+
+### Construction of principal curves
+
+    cc = load('test_data\circle\simple_circle.data');
+    computeElasticPrincipalGraph(cc,30,@parametersPrincipalCurve);
+
+### Construction of closed principal curves
+
+    cc = load('test_data\circle\simple_circle.data');
+    computeElasticPrincipalGraph(cc,30,@parametersPrincipalCircle);
