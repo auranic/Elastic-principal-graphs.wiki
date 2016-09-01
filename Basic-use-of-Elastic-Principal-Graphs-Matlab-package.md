@@ -33,7 +33,7 @@ mml - vdaoengine.analysis.grammars.MetroMapLayout Java container object implemen
 
 -----
 
-### Optional arguments, passed through varargin pairs
+### Optional arguments, passed through _name-value_ pairs
 
 _Changing the elastic coefficients of the graph_
 
@@ -73,7 +73,7 @@ This option allows reducing projecting the dataset into the subspace spanned by 
 
 ## Elastic principal graphs
 
-Two non-branching types of principal graphs have been implemented in the package together with principal trees. They are **principal curves** and ''principal circles'' (**principal closed curves**). 
+Two non-branching types of principal graphs have been implemented in the package together with principal trees. They are **principal curves** and ''principal circles'' (**principal closed curves**). All the above mentioned options are applicable for this type of graphs as well. However, constructing the metro map layout is not meaniningfull for these graphs.
 
 ### Construction of principal curves
 
