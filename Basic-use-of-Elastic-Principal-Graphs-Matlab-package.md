@@ -7,13 +7,7 @@ To construct default elastic principal tree for a data matrix, containing n rows
     data = load('test_data\iris\iris.data');
     [NodePositions,Edges,ReportTable,mml] = computeElasticPrincipalGraph(data,20);
 
-In this case, the default choice of the graph grammar will be used (the one constructing principal tree). For constructing principal curve or closed principal curve (principal circle) one has to call
-
-    [NodePositions,Edges,ReportTable,mml] = computeElasticPrincipalCurve(data,20);
-
-or
-
-    [NodePositions,Edges,ReportTable,mml] = computeElasticPrincipalCircle(data,20);
+In this case, the default choice of the graph grammar will be used (the one constructing principal tree). 
 
 The required arguments are data matrix and the number of nodes in the tree.
 The output is
@@ -40,27 +34,20 @@ ReportTable - table containing detailed report on constructing the graph
 
 _Changing the elastic coefficients of the graph_
 
-'EP', double - coefficient of elastic stretching of the graph
-'RP', double - penalty coefficient for deviation from harmonicity
+'Lambda', double - coefficient of elastic stretching of the graph (default - 0.01)
+'Mu', double - penalty coefficient for deviation from harmonicity (default - 0.1)
 
-**Example**: Setting stretching penalty to 0.01 and deviation from harmonicity penalty to 0.1
+**Example**: Setting stretching penalty to 0.1 and deviation from harmonicity penalty to 0.5
 
-     computeElasticPrincipalTree(data,20,'EP',0.01,'RP',0.1);
+     computeElasticPrincipalGraph(data,20,'Lambda',0.1,'Mu',0.5);
 
-_Setting parameters of the algorithm_
+_Using robust local version of the algorithm_
 
-'ParameterSet', @parameterFunction
-
-Examples of the functions setting the parameters
-[parametersDefaultPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersDefaultPrincipalTree.m)
-
-[parametersRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersRobustElasticPrincipalTree.m)
-
-[parametersTwoStageRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersTwoStageRobustElasticPrincipalTree.m)
+'TrimmingRadius', double - local radius used to define close neighbourhood of a graph node
 
 **Example**: using robust elastic principal graph algorithm instead of the default global one
      
-     computeElasticPrincipalTree(data,40,'ParameterSet',@parametersRobustElasticPrincipalTree);
+     computeElasticPrincipalGraph(data,40,'',);
 
 _Reducing dimension of the dataset_
 
@@ -72,18 +59,20 @@ This option allows reducing projecting the dataset into the subspace spanned by 
 
      computeElasticPrincipalTree(data,30,'ReduceDimension',50);
 
+__
+
 -----
 
-## Elastic principal graphs
+## Simple elastic principal graphs
 
-Two non-branching types of principal graphs have been implemented in the package together with principal trees. They are **principal curves** and ''principal circles'' (**principal closed curves**). All the above mentioned options are applicable for this type of graphs as well. However, constructing the metro map layout is not meaniningfull for these graphs.
+Two non-branching types of principal graphs have been implemented in the package together with principal trees. They are **principal curves** and ''principal circles'' (**principal closed curves**). All the above mentioned options are applicable for this type of graphs as well. 
 
 ### Construction of principal curves
 
     cc = load('test_data\circle\simple_circle.data');
-    computeElasticPrincipalGraph(cc,30,@parametersPrincipalCurve);
+    computeElasticPrincipalCurve(cc,30);
 
 ### Construction of closed principal curves
 
     cc = load('test_data\circle\simple_circle.data');
-    computeElasticPrincipalGraph(cc,30,@parametersPrincipalCircle);
+    computeElasticPrincipalCircle(cc,30);
