@@ -18,13 +18,13 @@ Elastic principal graphs method is a generalization of the <a href="https://en.w
 
 The method of elastic principal graphs is implemented in several programming languages:
 
-### MATLAB (this repository)
+#### MATLAB (this repository)
 
-### R (<a href="https://github.com/Albluca/rpgraph">developed by Luca Albergante</a>)
+#### R (<a href="https://github.com/Albluca/rpgraph">developed by Luca Albergante</a>)
 
-### Python (coming soon)
+#### Python (coming soon)
 
-### Java, as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">Andrei Zinovyev</a>, with an available MATLAB and R wrappers (the development in Java has been stopped.)
+#### Java, as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">Andrei Zinovyev</a>, with an available MATLAB and R wrappers (the development in Java has been stopped.)
 
 Examples of [basic use of the Elastic principal graphs in Matlab are here](https://github.com/auranic/Elastic-principal-graphs/wiki/Basic-use-of-Elastic-Principal-Graphs-Matlab-package).
 
