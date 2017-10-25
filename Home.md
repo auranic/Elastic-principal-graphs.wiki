@@ -1,6 +1,6 @@
 Welcome to the Elastic Principal Graphs Matlab and Java Implementation wiki!
 
-##Introduction
+## Introduction
 
 <table border=0><tr><td width=200><img width=150 src="https://upload.wikimedia.org/wikipedia/ru/e/e0/BranchingPrincipalComponents.gif" /></td> <td><a href="http://arxiv.org/pdf/1001.1122.pdf">Principal graphs are data approximators suitable for complex branching and non-linear <i>multidimensional</i> data distributions. The method includes construction of <i>principal trees</i>, <i>principal curves</i>, <i>principal closed curves</i>.</a> </td></tr></table>
 
@@ -14,7 +14,7 @@ Elastic principal graphs method id based on
 
 Elastic principal graphs method is a generalization of the <a href="https://en.wikipedia.org/wiki/Elastic_map">method of elastic maps</a> for approximating <a href="https://books.google.fr/books?id=ssPPTzuUwigC&printsec=frontcover#v=onepage&q&f=false">principal manifolds</a>.
 
-##Implementation and basic use
+## Implementation and basic use
 
 The method of elastic principal graphs is currently implemented in Java as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">Andrei Zinovyev</a>. 
 
@@ -30,7 +30,7 @@ Examples of [basic use of the Elastic principal graphs in Matlab are here](https
 
 [Human Genome Diversity Project, visualizing SNP profiles of human genomes](https://github.com/auranic/Elastic-principal-graphs/wiki/Human-Genome-Diversity-Project,-visualizing-SNP-profiles-of-human-genomes)
 
-##Bibliography on elastic principal graphs 
+## Bibliography on elastic principal graphs 
 
 (see also [complete bibliography on application of elastic energy method](https://github.com/auranic/Elastic-principal-graphs/wiki/Bibliography-on-the-elastic-principal-graphs-and-manifolds))
 
