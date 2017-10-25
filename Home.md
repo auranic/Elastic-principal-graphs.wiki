@@ -16,13 +16,19 @@ Elastic principal graphs method is a generalization of the <a href="https://en.w
 
 ## Implementation and basic use
 
-The method of elastic principal graphs is currently implemented in Java as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">Andrei Zinovyev</a>. 
+The method of elastic principal graphs is implemented in several programming languages:
 
-In this repository you find a Matlab interface to VDAOEngine, allowing creating graphical output and plotting: in particular, creating <a href="">Metro Map layout of a principal tree</a>.
+### MATLAB (this repository)
+
+### R (<a href="https://github.com/Albluca/rpgraph">developed by Luca Albergante</a>)
+
+### Python (coming soon)
+
+### Java, as a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">Andrei Zinovyev</a>, with an available MATLAB and R wrappers (the development in Java has been stopped.)
 
 Examples of [basic use of the Elastic principal graphs in Matlab are here](https://github.com/auranic/Elastic-principal-graphs/wiki/Basic-use-of-Elastic-Principal-Graphs-Matlab-package).
 
-##Examples of elastic principal graph construction
+## Examples of elastic principal graph construction
 
 [Two dimensional branching data distribution, with and without noise](https://github.com/auranic/Elastic-principal-graphs/wiki/2D-branching-data-distribution-example,-with-and-without-noise)
 
