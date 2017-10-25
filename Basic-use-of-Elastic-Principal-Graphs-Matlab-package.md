@@ -65,7 +65,8 @@ _Setting an initial graph configuration_
 **Example**: training the principal graph in two epochs: "rigid" and "soft"
 
      [NodePositions,Edges,ReportTable,mml] = computeElasticPrincipalGraph(data,20,'Lambda',0.1,'Mu',1);
-      close all; computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.001,'Mu',0.01);
+      close all; 
+       computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.001,'Mu',0.01);
 
 -----
 
