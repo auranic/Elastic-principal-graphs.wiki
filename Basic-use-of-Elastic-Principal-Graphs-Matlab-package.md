@@ -5,12 +5,11 @@ One of the simplest but non-trivial types of the principal graphs are graphs hav
 To construct default elastic principal tree for a data matrix, containing n rows (objects) and m columns (variables), run
 
     data = load('test_data/iris/iris.data');
-    [NodePositions,Edges,ReportTable,mml] = computeElasticPrincipalGraph(data,20);
+    [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,20);
 
 In this case, the default choice of the graph grammar will be used (the one constructing principal tree). 
 
-The required arguments are data matrix and the number of nodes in the tree.
-The output is
+The required arguments are data matrix and the number of nodes in the tree. The output is
 
 NodePositions - coordinates of the constructed tree nodes in the data space
 
@@ -57,9 +56,16 @@ This option allows reducing projecting the dataset into the subspace spanned by 
 
 **Example**: reduce dimension of the data to 50 before applying the principal tree algorithm
 
-     computeElasticPrincipalTree(data,30,'ReduceDimension',50);
+     computeElasticPrincipalGraph(data,30,'ReduceDimension',50);
 
-__
+_Setting an initial graph configuration_
+
+'InitGraph', structure having fields InitNodes and InitEdges
+
+**Example**: training the principal graph in two epochs: "rigid" and "soft"
+
+     [NodePositions,Edges,ReportTable,mml] = computeElasticPrincipalGraph(data,20,'Lambda',0.1,'Mu',1);
+      close all; computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.001,'Mu',0.01);
 
 -----
 
