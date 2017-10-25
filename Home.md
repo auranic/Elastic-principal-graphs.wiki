@@ -20,7 +20,8 @@ The method of elastic principal graphs is implemented in several programming lan
 
 #### MATLAB 
 
-This repository
+This repository. Example of [basic use of the Elastic principal graphs in Matlab is here](https://github.com/auranic/Elastic-principal-graphs/wiki/Basic-use-of-Elastic-Principal-Graphs-Matlab-package).
+
 
 #### R 
 
@@ -33,8 +34,6 @@ coming soon
 #### Java 
 
 As a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">Andrei Zinovyev</a>, with an available MATLAB and R wrappers (the development in Java has been stopped for now)
-
-Examples of [basic use of the Elastic principal graphs in Matlab are here](https://github.com/auranic/Elastic-principal-graphs/wiki/Basic-use-of-Elastic-Principal-Graphs-Matlab-package).
 
 ## Examples of elastic principal graph construction
 
