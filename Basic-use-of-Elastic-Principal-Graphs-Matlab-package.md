@@ -4,7 +4,7 @@ One of the simplest but non-trivial types of the principal graphs are graphs hav
 
 To construct default elastic principal tree for a data matrix, containing n rows (objects) and m columns (variables), run
 
-    data = load('test_data\iris\iris.data');
+    data = load('test_data/iris/iris.data');
     [NodePositions,Edges,ReportTable,mml] = computeElasticPrincipalGraph(data,20);
 
 In this case, the default choice of the graph grammar will be used (the one constructing principal tree). 
@@ -69,10 +69,10 @@ Two non-branching types of principal graphs have been implemented in the package
 
 ### Construction of principal curves
 
-    cc = load('test_data\circle\simple_circle.data');
+    cc = load('test_data/circle/simple_circle.data');
     computeElasticPrincipalCurve(cc,30);
 
 ### Construction of closed principal curves
 
-    cc = load('test_data\circle\simple_circle.data');
+    cc = load('test_data/circle/simple_circle.data');
     computeElasticPrincipalCircle(cc,30);
