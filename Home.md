@@ -49,7 +49,7 @@ As a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> libr
 
 <ol>
 
-<li><a href="http://arxiv.org/abs/1603.06828">Gorban A.N., Mirkes E.M., Zinovyev A. Robust principal graphs for data approximation. Proceedings of European Conference on Data Analysis-2015, 2-4/9/2015, Colchester, UK.</a>
+<li><a href="http://arxiv.org/abs/1603.06828">Gorban A., Mirkes E., Zinovyev A. Robust principal graphs for data approximation. Archives of Data Science 2(1):1:16, 2017.</a>
 
 <li><a href="http://www.ihes.fr/~zinovyev/papers/ZinovyevMirkes_CAMWA_2013.pdf">Zinovyev A. and Mirkes E. Data complexity measured by principal graphs. 2013. Computers and Mathematics with Applications 65:1471-1482.</a>
 
