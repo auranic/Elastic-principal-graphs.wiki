@@ -36,7 +36,7 @@ coming soon
 
 As a part of <a href="https://github.com/auranic/VDAOEngine">VDAOEngine</a> library developed by <a href="https://github.com/auranic">Andrei Zinovyev</a>, with an available MATLAB and R wrappers (the development in Java has been stopped for now)
 
-As a part of an interactive <a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm">Java applet</a> developed by <a href="https://github.com/Mirkes"></a> (can be used as a standalone application), implementing several data approximators (PCA, SOM, GSOM, Growing Neural Gas and Robust Elastic Principal Trees) for 2D case.  <a href="https://github.com/auranic/Elastic-principal-graphs/tree/master/MasterApplet">Provided as a part of this repository</a>.
+As a part of an interactive <a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm">Java applet</a> developed by <a href="https://github.com/Mirkes">Evgeny Mirkes</a> (can be used as a standalone application), implementing several data approximators (PCA, SOM, GSOM, Growing Neural Gas and Robust Elastic Principal Trees) for 2D case.  <a href="https://github.com/auranic/Elastic-principal-graphs/tree/master/MasterApplet">Provided as a part of this repository</a>.
 
 ## Examples of elastic principal graph construction
 
