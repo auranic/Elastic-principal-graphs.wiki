@@ -102,7 +102,7 @@ The number represent a sum of codes for several plots (1 - for accuracy/complexi
 
 **Example**: showing only PCA plot.
 
-[NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,20,'Plots',2);
+     [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,20,'Plots',2);
 
 _Boosting the algorithm performance by local optimization_
 
