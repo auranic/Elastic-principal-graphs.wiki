@@ -121,7 +121,7 @@ _Defining graph grammars_
 
 'GrowGrammars' and 'ShrinkGrammars' - arrays of string labels
 
-These options might be used to modify the default applicatoin of the graph grammars. Currently only four graph grammars are implemented, but in the future this set can be more extensive.
+These options might be used to modify the default applicatoin of the graph grammars. Currently only four graph grammar operations ('bisectedge','addnode2node','shrinkedge','removenode') are implemented, but in the future this set can be more extensive.
 
 **Example**: Growing principal trees without shrinking stage (accelerates the algorithm by a factor of 3 but makes it more prone to local minima in terms of the suboptimal graph structures, since any change in the tree structure remains irreversible).
 
