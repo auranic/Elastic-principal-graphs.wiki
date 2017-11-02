@@ -42,21 +42,27 @@ _Changing the elastic coefficients of the graph_
 
 _Using robust local version of the algorithm_
 
-'TrimmingRadius', double - local radius used to define close neighbourhood of a graph node
+'TrimmingRadius', double - local radius used to define close neighbourhood of a graph node. Used to construct robust local principal graphs described <a href="https://publikationen.bibliothek.kit.edu/1000068111/4086367">here</a>. Note that constructing robust principal trees requires a graph initialization different from the global one.
+Choosing TrimmingRadius requires certain expertise: however, function ComputeDataCoarseGrainedRadius
+gives a good initial estimate.
 
 **Example**: using robust elastic principal graph algorithm instead of the default global one
      
-     computeElasticPrincipalGraph(data,40,'',);
+     computeElasticPrincipalGraph(data,40,'TrimmingRadius',0.1);
 
 _Reducing dimension of the dataset_
 
-'Reduce dimension', integer
+'ReduceDimension', integer or array of integers
 
-This option allows reducing projecting the dataset into the subspace spanned by first M principal components, before constructing the principal graph.
+This option allows reducing projecting the dataset into the subspace spanned by first M principal components, before constructing the principal graph. If ReduceDimension is a single integer K then the dataset is projected into the linear subspace spanned by the first K principal components. If ReduceDimension is an array of two integers [K1,K2] then the dataset is projected into the linear subspace spanned by all principal components between K1 and K2 inclusively. By default, dimension reduction is not applied. If the number of the elements in the array is more than 2 then the specified principal component numbers will be used for dimension reduction.
 
-**Example**: reduce dimension of the data to 50 before applying the principal tree algorithm
+**Example**: reduce dimension of the data to 2 first principal components before applying the principal tree algorithm
 
-     computeElasticPrincipalGraph(data,30,'ReduceDimension',50);
+     computeElasticPrincipalGraph(data,30,'ReduceDimension',2);
+
+**Example**: removing the first principal component from the dataset (can be usefull in certain data analyses for data "normalization", e.g. removing average gene expression signal).
+
+     computeElasticPrincipalGraph(data,30,'ReduceDimension',[2 size(data,2)]);
 
 _Setting an initial graph configuration_
 
@@ -65,8 +71,9 @@ _Setting an initial graph configuration_
 **Example**: training the principal graph in two epochs: "rigid" and "soft"
 
      [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,20,'Lambda',0.1,'Mu',1);
-     close all; 
-       computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.001,'Mu',0.01);
+     close all;      
+  
+  computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.001,'Mu',0.01);
 
 -----
 
