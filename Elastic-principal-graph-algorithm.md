@@ -1,3 +1,5 @@
+Read also the <a href="https://github.com/auranic/Elastic-principal-graphs/blob/master/ElPiGraph_Methods.pdf">this text</a>.
+
 ### Input data for the algorithm
 
 **X** is the data matrix. Rows correspond to data points, columns to variables.
