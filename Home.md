@@ -20,7 +20,7 @@ Elastic principal graphs method is a generalization of the <a href="https://en.w
 
 The method of elastic principal graphs is implemented in several programming languages:
 
-#### MATLAB <a href="https://github.com/auranic/Elastic-principal-graphs">ElPiGraph.M</a> 
+#### MATLAB - <a href="https://github.com/auranic/Elastic-principal-graphs">ElPiGraph.M</a> 
 
 This repository. Example of [basic use of the Elastic principal graphs in Matlab is here](https://github.com/auranic/Elastic-principal-graphs/wiki/Basic-use-of-Elastic-Principal-Graphs-Matlab-package).
 
