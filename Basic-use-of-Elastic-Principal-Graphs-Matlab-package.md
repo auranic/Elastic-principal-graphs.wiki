@@ -123,6 +123,7 @@ _Defining graph grammars_
 
 These options might be used to modify the default applicatoin of the graph grammars. Currently only four graph grammar operations ('bisectedge','addnode2node','shrinkedge','removenode') are implemented, but in the future this set can be more extensive.
 
-**Example**: Growing principal trees without shrinking stage (accelerates the algorithm by a factor of 3 but makes it more prone to local minima in terms of the suboptimal graph structures, since any change in the tree structure remains irreversible).
+**Example**: Growing principal trees without shrinking step (accelerates significantly the principal tree algorithm but makes it more prone to local minima in terms of the suboptimal graph structures, since any change in the tree structure remains irreversible).
 
-     [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,20,'GrowGrammars',[{'bisectedge','addnode2node'}],'ShrinkGrammars',[]);
+     data = load('test_data/tree23/tree23_inflated.data');
+     [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,50,'GrowGrammars',[{'bisectedge','addnode2node'}],'ShrinkGrammars',[]);
