@@ -29,7 +29,27 @@ ReportTable - table containing detailed report on constructing the graph
 
 -----
 
-### Optional arguments, passed through _name-value_ pairs
+## Simple elastic principal graphs
+
+Two non-branching types of principal graphs have been implemented in the package together with principal trees. They are **principal curves** and ''principal circles'' (**principal closed curves**). All the above mentioned options are applicable for this type of graphs as well. 
+
+### Construction of principal curves
+
+    cc = load('test_data/circle/simple_circle.data');
+    computeElasticPrincipalCurve(cc,30);
+
+### Construction of closed principal curves
+
+    cc = load('test_data/circle/simple_circle.data');
+    computeElasticPrincipalCircle(cc,30);
+
+-----
+
+### Optional arguments of ComputeElasticPrincipalXXX functions, passed through _name-value_ pairs
+
+'verbose' - binary value
+
+verbose equals zero suppresses printing the report table on the fly.
 
 _Changing the elastic coefficients of the graph_
 
@@ -74,18 +94,35 @@ _Setting an initial graph configuration_
      close all;     
      computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.001,'Mu',0.01);
 
------
+_Controlling plotting behaviour_
 
-## Simple elastic principal graphs
+'Plots' - integer number
 
-Two non-branching types of principal graphs have been implemented in the package together with principal trees. They are **principal curves** and ''principal circles'' (**principal closed curves**). All the above mentioned options are applicable for this type of graphs as well. 
+The number represent a sum of codes for several plots (1 - for accuracy/complexity plot, 2 - for pca view plot, 4 - for metro map plot (applicable only to trees), 8 - for MSE plot). Default value is 11 (three generic plots are shown). Zero value will suppress all plots.
 
-### Construction of principal curves
+**Example**: showing only PCA plot.
 
-    cc = load('test_data/circle/simple_circle.data');
-    computeElasticPrincipalCurve(cc,30);
+[NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,20,'Plots',2);
 
-### Construction of closed principal curves
+_Boosting the algorithm performance by local optimization_
 
-    cc = load('test_data/circle/simple_circle.data');
-    computeElasticPrincipalCircle(cc,30);
+'LocalSearch' - integer value
+
+The algorithm of growing elastic principal graphs can be accelerated (approximately, by a factor of two for large graphs and datasets) by avoiding global graph optimization after each application of a graph grammar. The LocalSeach value is used to define the node neighbourhood in a graph for local optimization. The larger the LocalSearch value, the more the optimization is close to the global one. Reccomended value is 2.
+
+**Example**: Comparing two versions of the graph: one constructed using global optimization and one by local optimization.
+
+     data = load('test_data/tree23/tree23_inflated.data');
+     tic; [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,50,'Plots',2); toc;
+     figure;
+     tic; [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,50,'Plots',2,'LocalSearch',2); toc;
+
+_Defining graph grammars_
+
+'GrowGrammars' and 'ShrinkGrammars' - arrays of string labels
+
+These options might be used to modify the default applicatoin of the graph grammars. Currently only four graph grammars are implemented, but in the future this set can be more extensive.
+
+**Example**: Growing principal trees without shrinking stage (accelerates the algorithm by a factor of 3 but makes it more prone to local minima in terms of the suboptimal graph structures, since any change in the tree structure remains irreversible).
+
+     [NodePositions,Edges,ReportTable] = computeElasticPrincipalGraph(data,20,'GrowGrammars',[{'bisectedge','addnode2node'}],'ShrinkGrammars',[]);
