@@ -1,4 +1,4 @@
-Read also the <a href="https://github.com/auranic/Elastic-principal-graphs/blob/master/ElPiGraph_Methods.pdf">this text</a>.
+Here the most concise description of the algorithm is given. Read <a href="https://github.com/auranic/Elastic-principal-graphs/blob/master/ElPiGraph_Methods.pdf">this text</a> for a more complete still minimal description necessary to understand the algorithm in details.
 
 ### Input data for the algorithm
 
