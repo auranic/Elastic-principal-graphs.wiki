@@ -74,7 +74,7 @@ Using the robust version of the algorithm with trimming radius = 0.4 and slightl
 
     [NodePositions,Edges] = computeRobustElasticPrincipalGraph(data_noise,40,0.4,'Lambda',0.02);
 
-<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide6.PNG" />
+<img width=50% src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide6.PNG" />
 
 Of course, adding more noise to the branching pattern gradually makes detecting the branching structure more difficult. However, the algorithm is able to locate the main features of the structure even in the presence of strong noise.
 
@@ -86,5 +86,5 @@ Of course, adding more noise to the branching pattern gradually makes detecting 
      drawGraph2D(NodePositions,Edges); 
      title(sprintf('Percentage of noise points = %i%%',amount_of_noise));
 
-<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide7.PNG" />
+<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide7.png" />
 
