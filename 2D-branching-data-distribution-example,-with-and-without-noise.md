@@ -47,6 +47,12 @@ For more details on metro map layout, read the article <a href="http://www.ihes.
 
 Example of creating a metro map layout for a principal tree:
 
+     % compute the number of data points projected into each node
+     partition = PartitionData(data,NodePositions,100000,sum(data.^2,2));
+     NodeSizes = histc(partition,[min(partition):max(partition)]);
+     % draw the metro map layout, visualize the number of data points projected
+     drawMetroMap(NodePositions,Edges,'NodeSizes',NodeSizes)
+
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/MetroMap.PNG" />
 
 ## Adding noise to the data, applying <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Robust-principal-graphs">robust elastic principal tree</a>
