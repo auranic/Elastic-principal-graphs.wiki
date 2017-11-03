@@ -1,12 +1,14 @@
-###Introduction
+### Introduction
 
 Robust elastic principal graphs can resist certain amount of background noise added to the data distribution. In order to achive this, we suggested two approaches:
 
 1) [Trimming the data approximation energy term by a certain robustness radius](https://arxiv.org/pdf/1603.06828.pdf)
 
+See example of using robust version of ElPiGraph [here](https://github.com/auranic/Elastic-principal-graphs/wiki/2D-branching-data-distribution-example,-with-and-without-noise)
+
 2) [Exploiting the properties of piece-wise quadratic potentials (PQSQ)](https://arxiv.org/pdf/1605.06276.pdf)
 
-###Information on the parameter values used in ['Robust principal graphs for data approximation' paper by Gorban A.N., Mirkers E., Zinovyev A.](https://arxiv.org/pdf/1603.06828.pdf) to construct 2D examples of complex data distributions and their graph-based approximations.
+### Information on the parameter values used in ['Robust principal graphs for data approximation' paper by Gorban A.N., Mirkers E., Zinovyev A.](https://arxiv.org/pdf/1603.06828.pdf) to construct 2D examples of complex data distributions and their graph-based approximations.
 
 These parameters can be set in the <a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm">Java applet for constructing non-linear approximations of 2D data, using various algorithm</a>. See detailed description of the meaning of the method parameters at <a href="http://bioinfo-out.curie.fr/projects/elmap/applet/Master.htm">this page</a>.
 
