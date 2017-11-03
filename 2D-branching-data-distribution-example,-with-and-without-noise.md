@@ -76,9 +76,9 @@ Using the robust version of the algorithm with trimming radius = 0.4 and slightl
 
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide6.PNG" />
 
-Of course, adding more noise to the branching pattern gradually makes detecting the branching structure more difficult. However, the algorithm is able to locate the main features of the structure even with strong noise.
+Of course, adding more noise to the branching pattern gradually makes detecting the branching structure more difficult. However, the algorithm is able to locate the main features of the structure even in the presence of strong noise.
 
-     amount_of_noise = 100;
+     amount_of_noise = 200;
      data_noise = add_uniform_background_noise(data,amount_of_noise);
      [NodePositions,Edges] = computeRobustElasticPrincipalGraph(data_noise,30,0.35,'Lambda',0.02,'Plots',0);
      plot(data_noise(:,1),data_noise(:,2),'k.','MarkerSize',5); hold on; 
