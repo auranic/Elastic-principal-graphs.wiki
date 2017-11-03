@@ -9,4 +9,4 @@ More precisely, let us have a graph G with a set of vertices V and a set of edge
 
 <img width=400 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/ElasticEnergyFormula.png" />
 
-Read <a href="">the complete bibliography on elastic principal graphs and manifolds</a> for more details.
+Read <a href="https://github.com/auranic/Elastic-principal-graphs/wiki/Bibliography-on-the-elastic-principal-graphs-and-manifolds">the complete bibliography on elastic principal graphs and manifolds</a> for more details.
