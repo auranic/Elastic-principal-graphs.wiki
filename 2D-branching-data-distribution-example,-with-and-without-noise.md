@@ -66,16 +66,25 @@ Now let us add some background noise to the pattern to be approximated:
 
 Application of the default principal tree algorithm fails: the result is strongly affected by the bakground noise:
 
-    [NodePositions,Edges] = computeElasticPrincipalTree(data_noise,50);
+    [NodePositions,Edges] = computeElasticPrincipalGraph(data_noise,30);
 
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide5.PNG" />
 
-Using the robust version of the algorithm with normalized robustness radius = 0.4 corrects the situation.
+Using the robust version of the algorithm with trimming radius = 0.4 and slightly adjusted stretching elasticity identifies the branching structure almost correctly.
 
-    [NodePositions,Edges] = computeElasticPrincipalTree(data,50,'ParameterSet',@parametersRobustElasticPrincipalTree);
+    [NodePositions,Edges] = computeRobustElasticPrincipalGraph(data_noise,40,0.4,'Lambda',0.02);
 
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide6.PNG" />
 
-File 'parametersRobustElasticPrincipalTree.m' contains the full parameter set used to construct the robust principal tree. It should be modified in order to change the default robustness radius (line 'params.epochs(1).trimradius = 0.4;').
+Of course, adding more noise to the branching pattern gradually makes detecting the branching structure more difficult. However, the algorithm is able to locate the main features of the structure even with strong noise.
 
+     amount_of_noise = 100;
+     data_noise = add_uniform_background_noise(data,amount_of_noise);
+     [NodePositions,Edges] = computeRobustElasticPrincipalGraph(data_noise,30,0.35,'Lambda',0.02,'Plots',0);
+     plot(data_noise(:,1),data_noise(:,2),'k.','MarkerSize',5); hold on; 
+     plot(data(:,1),data(:,2),'r.','MarkerSize',5); 
+     drawGraph2D(NodePositions,Edges); 
+     title(sprintf('Percentage of noise points = %i%%',amount_of_noise));
+
+<img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/2Dexample/Slide7.PNG" />
 
