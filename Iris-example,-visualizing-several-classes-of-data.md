@@ -22,15 +22,14 @@ Now recompute the metro map layout and draw the graph together with pie-charts s
 
 <img width=400 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide2.png" />
 
-The coloring of classes in this plot is random. Let us assign specific colors to classes of points:
+The coloring of classes in this plot is pre-defined. Let us assign some colors to the classes of points:
 
-    lcm('Iris-setosa') = [1 0 0]; % Setosa will be red
-    lcm('Iris-versicolor') = [0 1 0]; % Versicolor will be green
-    lcm('Iris-virginica') = [0 0 1]; % Virginica will be blue
-
+    lcm('Iris-setosa') = [1 1 0]; % Setosa will be yellow
+    lcm('Iris-versicolor') = [0 1 1]; % Versicolor will be light blue
+    lcm('Iris-virginica') = [1 0 1]; % Virginica will be purple
     close all; 
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
-    drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels,'LabelColorMap',lcm);
+    drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels,NodesMM,'LabelColorMap',lcm);
 
 <img width=400 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide3.png" />
 
