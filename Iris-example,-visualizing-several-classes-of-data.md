@@ -9,7 +9,7 @@ First, load the data from a tab-delimited table, convert numerical data to z-sco
 
 Construct an elastic principal tree with 20 nodes (it is slightly more that 17 which seems to be optimal from the Complexity/Accuracy plot).
 
-    [NodePositions,Edges] = computeElasticPrincipalTree(irisz,20);
+    [NodePositions,Edges] = computeElasticPrincipalGraph(irisz,20);
 
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide1.png" />
 
