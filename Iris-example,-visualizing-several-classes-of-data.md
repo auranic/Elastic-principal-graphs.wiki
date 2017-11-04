@@ -13,12 +13,9 @@ Construct an elastic principal tree with 20 nodes (it is slightly more that 17 w
 
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide1.png" />
 
-Now recompute the metro map layout
+Now recompute the metro map layout and draw the graph together with pie-charts showing distribution of data point class labels. Note that the labeling should be a row-vector of strings.
 
     NodesMM = computeMetroMapLayout(NodePositions,Edges);
-
-and draw the graph together with pie-charts showing distribution of data point class labels. Note that the labeling should be a row-vector of strings.
-
     close all; 
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
     lcm = drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels);
