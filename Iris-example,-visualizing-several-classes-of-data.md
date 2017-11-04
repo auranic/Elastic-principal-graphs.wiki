@@ -18,7 +18,7 @@ Now recompute the metro map layout and draw the graph together with pie-charts s
     NodesMM = computeMetroMapLayout(NodePositions,Edges);
     close all; 
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0); 
-    lcm = drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels);
+    lcm = drawPieChartsMetroMap(NodePositions,Edges,irisz,pointlabels,NodesMM);
 
 <img width=400 src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/iris/Slide2.png" />
 
