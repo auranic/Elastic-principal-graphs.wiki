@@ -49,11 +49,11 @@ The result of this elastic tree construction is not satisfactory: for higher ela
 
 Now let us try to use the robust version of the elastic principal graph. The [parametersRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersRobustElasticPrincipalTree.m) file describes the parameters of the elastic tree.
 
-    [NodePositions,Edges] = computeElasticPrincipalTree(hgdp,30,'ParameterSet',@parametersRobustElasticPrincipalTree);
+    [NodePositions,Edges] = computeElasticPrincipalGraph(hgdp,30,'TrimmingRadius',0.25);
     close all;
     NodesMM = computeMetroMapLayout(NodePositions,Edges);
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0);
-    drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,'LabelColorMap',lcm);
+    drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,NodesMM,'LabelColorMap',lcm);
 
 The result of this code is also not satisfactory. Though the principal tree now is able to follow the local structure of the data distribution, it describes it only in one particular region, where the density of the data is the highest. The robust elastic principal tree is not able to pass the gaps in the data distribution larger than the robustness radius, because the distant points do not influence the change of the node positions and not visible to the tree.
 
