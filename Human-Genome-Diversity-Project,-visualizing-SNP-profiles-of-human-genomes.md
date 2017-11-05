@@ -59,10 +59,10 @@ The result of this code is also not satisfactory. Though the principal tree now 
 
 <img src="https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/HGDP_SNP/Slide2.png" />
 
-Now let us combine two strategies (global and local robust) in one algorithm, constructing first the standard principal tree with relatively high elasticity coefficients, and use this configuration as the initial position to learn the local details of the data distribution. File [parametersTwoStageRobustElasticPrincipalTree.m](https://github.com/auranic/Elastic-principal-graphs/blob/master/ElasticPrincipalGraphs_matlab/parametersTwoStageRobustElasticPrincipalTree.m) describes two such epochs for training the principal tree. Notice that we have to specify the number of nodes to be learned separately for each epoch (second function argument).
+Now let us combine two strategies (global and local robust) in one algorithm, constructing first the standard principal tree with relatively high elasticity coefficients, and use this configuration as the initial position to learn the local details of the data distribution. 
 
-    [NodePositions,Edges] = computeElasticPrincipalTree(hgdp,[30,30],'ParameterSet',@parametersTwoStageRobustElasticPrincipalTree);
-    close all;
+    [NodePositions,Edges] = computeElasticPrincipalGraph(hgdp,30,'Lambda',0.01,'Mu',1,'Plots',0);
+    [NodePositions,Edges] =  computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.0001,'Mu',0.0001,'TrimmingRadius',0.25);
     NodesMM = computeMetroMapLayout(NodePositions,Edges);
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0);
     drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,'LabelColorMap',lcm);
