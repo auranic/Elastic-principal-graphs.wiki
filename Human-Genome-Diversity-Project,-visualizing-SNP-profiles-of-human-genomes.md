@@ -62,10 +62,10 @@ The result of this code is also not satisfactory. Though the principal tree now 
 Now let us combine two strategies (global and local robust) in one algorithm, constructing first the standard principal tree with relatively high elasticity coefficients, and use this configuration as the initial position to learn the local details of the data distribution. 
 
     [NodePositions,Edges] = computeElasticPrincipalGraph(hgdp,30,'Lambda',0.01,'Mu',1,'Plots',0);
-    [NodePositions,Edges] =  computeElasticPrincipalGraph(data,30,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.0001,'Mu',0.0001,'TrimmingRadius',0.25);
+    [NodePositions,Edges] =  computeElasticPrincipalGraph(hgdp,60,'InitGraph',struct('InitNodes',NodePositions,'InitEdges',Edges),'Lambda',0.0001,'Mu',0.0001,'TrimmingRadius',0.25,'Plots',0);
     NodesMM = computeMetroMapLayout(NodePositions,Edges);
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0);
-    drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,'LabelColorMap',lcm);
+    drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,NodesMM,'LabelColorMap',lcm);
 
 This time the principal tree fits both the global distribution of the data (geographical regions) and also approximates the local details of the data distribution.
 
