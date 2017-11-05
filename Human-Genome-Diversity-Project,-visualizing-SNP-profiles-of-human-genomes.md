@@ -37,11 +37,11 @@ These data are usually shown in projection onto the first two principal componen
 
 Now, we construct the standard elastic principal tree and visualize it using Metro Map Layout. We explicitly specify the values of elasticity coefficients ep (for stretching) and rp (for deviation from harmonicity).
 
-    [NodePositions,Edges] = computeElasticPrincipalTree(hgdp,30,'EP',0.01,'RP',0.1);
+    [NodePositions,Edges] = computeElasticPrincipalGraph(hgdp,30,'Lambda',0.01,'Mu',0.1);
     close all;
     NodesMM = computeMetroMapLayout(NodePositions,Edges);
     drawGraph2D(NodesMM,Edges,'ShowClusterNumbers',0);
-    drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,'LabelColorMap',lcm);
+    drawPieChartsMetroMap(NodePositions,Edges,hgdp,labelNations,NodesMM,'LabelColorMap',lcm);
 
 The result of this elastic tree construction is not satisfactory: for higher elasticity coefficients the tree does not trace the local details of the data distribution, learning only the global structure corresponding roughly to geographical regions; for smaller elasticity coefficients, the tree starts to be unconstrained and forms extensive branching. Below are several runs of the elastic principal tree construction with various elasticity parameters:
 
