@@ -4,7 +4,7 @@ ElPiGraph allows controling appearance of branches of higher orders independentl
 
 In case of presence of excessive branching, it is recommended to set up the first branching control parameter 'Alpha' to a small value (e.g., 0.01). Using second parameter, 'Beta', remains experimental and much less efficient in typical scenarios.
 
-Note that changing value of 'Alpha' from 0 to a large value (e.g., 1) allows switching from absence of excessive branching penalty to effective interdiction of branching (thus, constructing a principal curve instead of a tree).
+Note that changing value of 'Alpha' from 0 to a large value (e.g., 1) allows gradual change from the absence of excessive branching penalty to effective interdiction of branching (thus, constructing a principal curve instead of a tree).
 
 To see the advantage of using control for branching, execute the following code:
 
