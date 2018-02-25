@@ -1,0 +1,1 @@
+![](https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/branching_control/branching_control.png)
