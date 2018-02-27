@@ -17,3 +17,7 @@ To see the advantage of using control for branching, execute the following code:
 The result is shown in figure below. In this artificial data distribution, one part of the distribution is characterized by a 'thick turn', when the variance locally increases in the region of the largest curvature. This pattern frequently appears after applying diffusion maps-like methods for data dimension reduction. The example shows that using branching controls does not compromise detecting major branches while eliminating minor non-essential branches.  
 
 ![](https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/branching_control/branching_control.png)
+
+Yet an other example of applying increasing values of 'Alpha' branching control to the data which is not supposed to have branching points:
+
+![](https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/branching_control/simple_circle.png)
