@@ -4,8 +4,6 @@ ElPiGraph allows controling appearance of branches of higher orders independentl
 
 In case of presence of excessive branching, it is recommended to set up the first branching control parameter 'Alpha' to a small value (e.g., 0.01). Using second parameter, 'Beta', remains experimental and much less efficient in typical scenarios.
 
-Note that changing value of 'Alpha' from 0 to a large value (e.g., 1) allows gradual change from the absence of excessive branching penalty to effective interdiction of branching (thus, constructing a principal curve instead of a tree).
-
 To see the advantage of using control for branching, execute the following code:
 
     data = load('test_code/branchingTest/thick_turn.data');
@@ -18,6 +16,7 @@ The result is shown in figure below. In this artificial data distribution, one p
 
 ![](https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/branching_control/branching_control.png)
 
-Yet an other example of applying increasing values of 'Alpha' branching control to the data which is not supposed to have branching points:
+Note that changing value of 'Alpha' from 0 to a large value (e.g., 1) allows gradual change from the absence of excessive branching penalty to effective interdiction of branching (thus, constructing a principal curve instead of a tree).
+An example below shows applying increasing values of 'Alpha' branching control to the data which is not supposed to have branching points.
 
 ![](https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/branching_control/simple_circle.png)
