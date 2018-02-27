@@ -14,6 +14,6 @@ To see the advantage of using control for branching, execute the following code:
     set(gcf,'Position',[x(1)-x(3) x(2) x(3) x(4)]); 
     computeElasticPrincipalGraph(data,nnodes,'BranchingControls',[0.01,0],'Plots',2);
 
-The result is shown in figure below. In this artificial data distribution, one part of the distribution is characterized by a 'thick turn', when the variance locally increases in the region of the largest curvature. This pattern frequently appears after applying diffusion maps-like methods for data dimension reduction. The example shows that using branching controls does not compromise detecting major branches while eliminating minor non-essential branches.
+The result is shown in figure below. In this artificial data distribution, one part of the distribution is characterized by a 'thick turn', when the variance locally increases in the region of the largest curvature. This pattern frequently appears after applying diffusion maps-like methods for data dimension reduction. The example shows that using branching controls does not compromise detecting major branches while eliminating minor non-essential branches.  
 
 ![](https://github.com/auranic/Elastic-principal-graphs/blob/master/FiguresWiki/branching_control/branching_control.png)
