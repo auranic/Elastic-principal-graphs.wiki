@@ -6,6 +6,6 @@ Below you see an example of how ElPiGraph solves the Travel Maze problem by appr
 
 This image is produced by the following script in ElPiGraph.M
 
-     test_code/testTravelMazeProblem
+     setallpaths; testTravelMazeProblem;
 
 In this example we assume the number of trajectories known (three). It is relatively simple to make an algorithm which will find the number of trajectories automatically, by checking if the set of captured points is empty.
