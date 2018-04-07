@@ -8,4 +8,4 @@ This image is produced by the following script in ElPiGraph.M
 
      setallpaths; testTravelMazeProblem;
 
-In this example we assume the number of trajectories known (three). It is relatively simple to make an algorithm which will determine the number of trajectories automatically, by checking if the set of captured points is empty.
+In this example we assume the number of trajectories known (three). It is relatively simple to improve the script such that it will determine the number of trajectories automatically, by checking if the set of captured points is empty.
